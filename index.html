@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>반도체 브리핑 모음</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="반도체 업계 데일리 브리핑과 주간 요약을 회차별로 모아 둔 목차입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 한 단 읽기용 칼럼(최대 46rem). 위계: 보고서 제목(굵고 큼) > 날짜·종류(강조색) > 핵심 요약(본문) > 항목·태그(작고 흐림) */
+:root{--bg:#f5f6f4;--surface:#fff;--ink:#141c1f;--body-ink:#38454a;--muted:#6b787c;--line:#d7dcda;--accent:#a2501c;--accent-soft:#f3e4d8;--on-accent:#fff;
+--body:"IBM Plex Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;--mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#13191b;--surface:#1b2325;--ink:#f1f5f4;--body-ink:#c3cdce;--muted:#8b999b;--line:#313b3d;--accent:#e39a66;--accent-soft:#3a2a1f;--on-accent:#13191b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#13191b;--surface:#1b2325;--ink:#f1f5f4;--body-ink:#c3cdce;--muted:#8b999b;--line:#313b3d;--accent:#e39a66;--accent-soft:#3a2a1f;--on-accent:#13191b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+main{max-width:46rem;margin:0 auto;padding:2.25rem 1.25rem 4rem;display:flex;flex-direction:column;gap:1.75rem}
+header{display:flex;flex-direction:column;gap:.35rem;border-bottom:2px solid var(--ink);padding-bottom:1.1rem}
+.eyebrow{font-family:var(--mono);font-size:.74rem;font-weight:500;letter-spacing:.08em;color:var(--muted)}
+h1{font-size:2.1rem;font-weight:700;line-height:1.25;margin:0;letter-spacing:-.02em;text-wrap:balance}
+</style>
+<header>
+  <span class="eyebrow">ARCHIVE · SEMICONDUCTOR</span>
+  <h1>반도체 브리핑 모음</h1>
+</header>
+
+<style>
+.finder{display:flex;flex-direction:column;gap:.8rem}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+#q{flex:1 1 14rem;min-width:0;font:inherit;padding:.6rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+button{font:inherit;cursor:pointer}
+.btn{padding:.5rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font-size:.88rem}
+.btn[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+#count{font-family:var(--mono);font-size:.76rem;color:var(--muted);margin:0}
+</style>
+<section class="finder" aria-label="찾기">
+  <div class="row">
+    <input id="q" type="search" aria-label="주제로 찾기" placeholder="예: Ru 배선, BSPDN, 하이브리드 본딩" autocomplete="off">
+    <button class="btn" id="clear" type="button">지우기</button>
+  </div>
+  <div class="row" id="kinds" hidden></div>
+  <p id="count" aria-live="polite"></p>
+</section>
+
+<style>
+#list{display:flex;flex-direction:column;gap:1.1rem}
+.entry{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.25rem 1.4rem 1.1rem;display:flex;flex-direction:column;gap:.7rem}
+.entry[data-kind="주간"]{border-left:4px solid var(--accent)}
+.entry[hidden]{display:none}
+.meta{display:flex;gap:.6rem;align-items:center;font-family:var(--mono);font-size:.84rem;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.kind{font-family:var(--body);font-size:.72rem;font-weight:700;letter-spacing:0;padding:.05rem .5rem;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
+.entry[data-kind="주간"] .kind{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.entry h2{font-size:1.35rem;font-weight:700;line-height:1.35;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.entry h2 a{color:var(--ink);text-decoration:none}
+.entry h2 a:hover{color:var(--accent);text-decoration:underline}
+.sum{margin:0;padding-left:1.3rem;display:flex;flex-direction:column;gap:.35rem;font-size:.97rem;color:var(--body-ink)}
+.sum li::marker{font-family:var(--mono);font-weight:600;color:var(--accent)}
+details{font-size:.86rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.65rem}
+summary{cursor:pointer;font-weight:500}
+.items{margin:.5rem 0 0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.2rem;line-height:1.55}
+.tags{margin:0;display:flex;flex-wrap:wrap;gap:.3rem}
+.tag{font-size:.72rem;line-height:1.5;padding:.05rem .5rem;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.tag:hover{border-color:var(--accent);color:var(--accent)}
+#none{color:var(--muted);font-size:.94rem;margin:0}
+footer{border-top:1px solid var(--line);padding-top:1rem;font-size:.8rem;color:var(--muted)}
+footer p{margin:0}
+@media (max-width:420px){h1{font-size:1.7rem}.entry h2{font-size:1.2rem}.entry{padding:1.05rem 1.05rem .95rem}}
+</style>
+<section id="list" aria-label="회차 목록">
+</section>
+<p id="load" style="color:var(--muted);font-size:.94rem;margin:0">목록을 불러오는 중입니다.</p>
+<p id="none" hidden>맞는 회차가 없습니다. 다른 단어로 찾아보세요.</p>
+
+<footer><p>공개된 뉴스·학회 자료를 AI가 수집해 요약한 브리핑입니다. 수치와 해석은 각 보고서의 원문 링크에서 확인하세요. 검색은 이 목차에 적힌 요약·항목 제목·태그를 대상으로 하며, 보고서 본문 전체를 찾지는 않습니다.</p></footer>
+
+</main>
+<script>
+var esc=function(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
+fetch('data/issues.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(d){
+  document.getElementById('list').innerHTML=(d.issues||[]).map(function(i){
+    return '<article class="entry" data-kind="'+esc(i.kind)+'" data-date="'+esc(i.date)+'">'
+      +'<div class="meta"><time datetime="'+esc(i.date)+'">'+esc(i.date)+'</time><span class="kind">'+esc(i.kind)+'</span></div>'
+      +'<h2><a href="'+esc(i.url)+'">'+esc(i.title)+'</a></h2>'
+      +'<ol class="sum">'+(i.summary||[]).map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol>'
+      +'<details><summary>다룬 항목 '+(i.items||[]).length+'건</summary><ul class="items">'+(i.items||[]).map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></details>'
+      +'<p class="tags">'+(i.tags||[]).map(function(x){return '<span class="tag">'+esc(x)+'</span>';}).join('')+'</p></article>';
+  }).join('');
+  document.getElementById('load').hidden=true;
+  start();
+}).catch(function(e){document.getElementById('load').textContent='목록을 불러오지 못했습니다. 잠시 뒤 새로 고쳐 주세요.';console.warn('[issues]',e);});
+function start(){
+  var q=document.getElementById('q'),list=document.getElementById('list'),count=document.getElementById('count'),
+      none=document.getElementById('none'),kinds=document.getElementById('kinds');
+  var entries=[].slice.call(list.querySelectorAll('.entry')),kind='';
+  function norm(s){return s.toLowerCase().replace(/\s+/g,' ').replace(/[₀-₉]/g,function(c){return String(c.charCodeAt(0)-8320);});}
+  entries.forEach(function(e){e._text=norm(e.textContent);});
+  function apply(){
+    var words=norm(q.value.trim()).split(/\s+/).filter(Boolean),shown=0;
+    entries.forEach(function(e){
+      var ok=(!kind||e.getAttribute('data-kind')===kind)&&words.every(function(w){return e._text.indexOf(w)>-1;});
+      e.hidden=!ok;if(ok)shown++;
+      var d=e.querySelector('details');if(d)d.open=ok&&words.length>0;
+    });
+    none.hidden=shown>0;
+    count.textContent=(words.length||kind)?('전체 '+entries.length+'건 중 '+shown+'건'):('전체 '+entries.length+'건');
+  }
+  function setQ(v){q.value=(norm(q.value.trim())===norm(v))?'':v;apply();}
+  // 카드의 태그를 누르면 그 태그로 찾는다
+  entries.forEach(function(e){[].forEach.call(e.querySelectorAll('.tag'),function(t){
+    var k=t.textContent.trim();
+    t.setAttribute('role','button');t.tabIndex=0;t.style.cursor='pointer';
+    t.addEventListener('click',function(){setQ(k);window.scrollTo(0,0);});
+    t.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();setQ(k);window.scrollTo(0,0);}});
+  });});
+  // 일간/주간처럼 종류가 둘 이상일 때만 종류 버튼을 보인다
+  var ks=[];entries.forEach(function(e){var k=e.getAttribute('data-kind');if(k&&ks.indexOf(k)<0)ks.push(k);});
+  if(ks.length>1){kinds.hidden=false;['전체'].concat(ks).forEach(function(k){
+    var b=document.createElement('button');b.type='button';b.className='btn';b.textContent=k;
+    b.setAttribute('aria-pressed',String(k==='전체'));
+    b.addEventListener('click',function(){kind=(k==='전체')?'':k;
+      [].forEach.call(kinds.children,function(x){x.setAttribute('aria-pressed',String(x===b));});apply();});
+    kinds.appendChild(b);});}
+  q.addEventListener('input',apply);
+  document.getElementById('clear').addEventListener('click',function(){q.value='';apply();q.focus();});
+  apply();
+}
+</script>
+</body>
+</html>

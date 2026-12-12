@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>반도체 주간 요약 2026-12-12</title>
+<meta name="claude:search" content="2026년 12월 둘째 주 반도체 업계 주간 요약. 배선·BEOL, 박막 증착, 후면전력공급, 하이브리드 본딩 소식을 먼저 자세히 다루고 로직·메모리·패키징·기업·정책·장비 동향과 다음 주 일정을 정리한 한국어 읽기용 뉴스레터 페이지. 목차가 있는 한 단 문서 레이아웃이며 출처 링크가 붙어 있다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* layout: one reading column (max 46rem), sticky-free; mono labels mark section kind and dates; copper accent = interconnect metal */
+:root{
+  --bg:#f4f5f3;
+  --surface:#ffffff;
+  --ink:#1b2224;
+  --muted:#5b676a;
+  --line:#d6dbd9;
+  --accent:#a2501c;
+  --accent-soft:#f3e4d8;
+  --note:#1f5f66;
+  --note-soft:#e0eeee;
+  --font-body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#14191a;
+    --surface:#1c2324;
+    --ink:#e6ebea;
+    --muted:#9aa7a8;
+    --line:#323c3d;
+    --accent:#e39a66;
+    --accent-soft:#3a2a1f;
+    --note:#7fc4ca;
+    --note-soft:#1d3336;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#14191a;
+  --surface:#1c2324;
+  --ink:#e6ebea;
+  --muted:#9aa7a8;
+  --line:#323c3d;
+  --accent:#e39a66;
+  --accent-soft:#3a2a1f;
+  --note:#7fc4ca;
+  --note-soft:#1d3336;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16.5px;line-height:1.78;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem;display:flex;flex-direction:column;gap:2.75rem}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+header{display:flex;flex-direction:column;gap:.6rem;border-bottom:2px solid var(--ink);padding-bottom:1.5rem}
+.eyebrow{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+h1{font-size:2rem;line-height:1.25;margin:0;font-weight:700;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:1.4rem;line-height:1.35;margin:0;font-weight:700;text-wrap:balance}
+h3{font-size:1.08rem;line-height:1.45;margin:0;font-weight:600;text-wrap:balance}
+p{margin:0}
+.lede{color:var(--muted);font-size:.98rem}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
+nav a{display:inline-block;font-size:.86rem;padding:.2rem .65rem;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);background:var(--surface)}
+nav a:hover{border-color:var(--accent);color:var(--accent)}
+section{display:flex;flex-direction:column;gap:1.1rem}
+.sec-head{display:flex;flex-direction:column;gap:.25rem}
+.glance{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:1.3rem 1.4rem}
+.glance ol{margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:.8rem}
+.glance li::marker{font-family:var(--font-mono);color:var(--accent);font-weight:500}
+.item{display:flex;flex-direction:column;gap:.6rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0;padding-top:0}
+.tag{font-family:var(--font-mono);font-size:.74rem;color:var(--accent);letter-spacing:.03em}
+.src{font-size:.86rem;color:var(--muted)}
+.src a{color:var(--muted)}
+.src a:hover{color:var(--accent)}
+.plain{background:var(--note-soft);border-radius:6px;padding:.7rem .95rem;font-size:.92rem;color:var(--ink)}
+.plain b{color:var(--note);font-weight:600}
+.flag{display:inline-block;font-size:.72rem;font-family:var(--font-mono);padding:.05rem .45rem;border-radius:4px;background:var(--accent-soft);color:var(--accent);vertical-align:.08em;margin-right:.3rem;white-space:nowrap}
+ul.tight{margin:0;padding-left:1.15rem;display:flex;flex-direction:column;gap:.45rem}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.9rem;line-height:1.55}
+th,td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-weight:600;background:var(--bg);font-size:.82rem;color:var(--muted)}
+td.num,th.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.deep{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1.5rem 1.4rem;display:flex;flex-direction:column;gap:1rem}
+.cal{display:grid;grid-template-columns:7.2rem 1fr;gap:.7rem 1rem;margin:0}
+.cal dt{font-family:var(--font-mono);font-size:.82rem;color:var(--accent);padding-top:.2rem;font-variant-numeric:tabular-nums}
+.cal dd{margin:0}
+footer{border-top:1px solid var(--line);padding-top:1.2rem;font-size:.84rem;color:var(--muted);display:flex;flex-direction:column;gap:.4rem}
+@media (max-width:480px){
+  body{font-size:16px}
+  h1{font-size:1.6rem}
+  .cal{grid-template-columns:1fr;gap:.15rem 0}
+  .cal dd{margin-bottom:.7rem}
+  .glance,.deep{padding:1.1rem 1rem}
+}
+</style>
+</head>
+<body>
+<p style="max-width:46rem;margin:0 auto;padding:1rem 1.25rem 0;font-size:.9rem"><a href="../index.html">← 반도체 브리핑 모음</a></p>
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">Weekly · 2026-12-06 → 2026-12-12</div>
+  <h1>반도체 주간 요약 2026-12-12</h1>
+  <p class="lede">IEDM 개막 주간입니다. 이번 호는 배선·BEOL 발표 예고가 많아 관심 분야 비중이 평소보다 큽니다. IEDM 논문은 대부분 12월 14~16일 발표 예정이라, 아래 수치는 학회 프로그램 초록과 사전 보도 기준입니다.</p>
+  <nav aria-label="목차">
+    <ul>
+      <li><a href="#glance">한눈에 보기</a></li>
+      <li><a href="#focus">관심 분야 정리</a></li>
+      <li><a href="#fields">분야별 정리</a></li>
+      <li><a href="#deep">기술 심층</a></li>
+      <li><a href="#next">다음 주 일정</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="glance">
+  <div class="sec-head"><span class="eyebrow">01</span><h2>이번 주 한눈에 보기</h2></div>
+  <div class="glance">
+    <ol>
+      <li><b>IEDM 2026(12/12~16) 배선 세션에 굵직한 발표가 몰렸습니다.</b> imec·삼성전자·Lam·ASML의 18nm 피치 루테늄(Ru) 직접식각 배선 전기 검증, TSMC의 신규 배선 도체 PtCoO₂, 삼성전자의 2nm 후면전력(BSPDN) 직접 후면 콘택이 같은 세션(12/15)에 나옵니다.</li>
+      <li><b>미국이 BSPDN을 수출통제 대상에 올렸습니다.</b> 상무부 BIS가 BSPDN 설계 소프트웨어와 제조 기술을 전 세계 대상 허가 품목으로 지정했고 12월 15일 발효됩니다. 배선 기술이 처음으로 수출통제의 명시적 대상이 된 사례입니다.</li>
+      <li><b>장비 투자는 5년 연속 최대치 전망입니다.</b> SEMI는 2026년 장비 매출을 1,820억 달러(+35.1%), 2028년 2,790억 달러로 올려 잡았고, D램 장비가 +65%로 가장 가파릅니다.</li>
+      <li><b>메모리는 계약가 강세와 현물 조정이 엇갈립니다.</b> 삼성전자 4분기 D램 계약가 약 20% 인상, 2027년 HBM4 가격 2배 전망이 나온 한편, 낸드와 D램 현물가는 내리기 시작해 정점 논쟁이 붙었습니다.</li>
+      <li><b>하이브리드 본딩은 기대와 현실의 간격이 드러났습니다.</b> HBM 적용 시점이 파티클 문제로 HBM5까지 밀린다는 진단이 나왔고, 일본은 200℃ 이하 300mm 무보이드 접합을, 중국은 웨이퍼 본딩 기반 3D 낸드 설계 기술의 수출 제한을 들고 나왔습니다.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="focus">
+  <div class="sec-head"><span class="eyebrow">02 · 최우선</span><h2>관심 분야 정리</h2>
+  <p class="lede">배선 금속과 구조, 후면전력, 신뢰성, 하이브리드 본딩, 증착 설비 순서입니다.</p></div>
+
+  <div class="item">
+    <span class="tag">배선 금속 · 세미다마신 · IEDM 21-1</span>
+    <h3>18nm 피치 Ru 직접식각 배선, High-NA EUV 한 번 노광으로 전기 검증</h3>
+    <p>imec, 삼성전자, Lam Research, ASML이 공동으로 0.55 NA(High-NA) EUV 단일 노광과 Ru 직접식각(DME, direct metal etch)을 조합해 18nm 피치(하프피치 9nm) 배선을 만들고 전기적으로 검증한 결과를 12월 15일 발표합니다. 1.2mm 길이의 선에서 불량이 검출되지 않았고, 20nm 피치와 저항 분포를 비교한 데이터가 실립니다. 감광재는 금속산화물 레지스트(MOR), 현상은 건식입니다. 블랭킷 Ru 막을 깔고 깎는 방식이라 막질과 식각 선택비, 측벽·LER 제어가 저항을 좌우합니다.</p>
+    <p>설계 측면 이득도 함께 제시됩니다. 최하층 배선(M0)을 곡선형으로 그리면 M1 배선 자원이 11% 늘고, M3~M12 배선 사용량은 9%, V2~V12 비아 수는 13% 줄어든다는 계산입니다. 절대 저항값과 신뢰성 데이터는 사전 자료에 없으므로 발표 후 확인이 필요합니다. 특정 양산 노드 적용을 뜻하는 결과는 아닙니다.</p>
+    <p class="plain"><b>용어</b> 피치는 이웃한 선의 반복 간격(선폭+간격)입니다. DTCO는 공정과 회로 설계를 함께 조정해 칩 면적·성능을 뽑아내는 방법입니다. 자세한 배경은 아래 <a href="#deep">기술 심층</a>에서 다룹니다.</p>
+    <p class="src">출처: <a href="https://www.etnews.com/20261207000270">전자신문(12/7)</a> · <a href="https://www.blog.baldengineering.com/2026/12/iedm-2026-imec-samsung-asml-and-lam.html">BALD Engineering(12/9)</a> · <a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf">IEDM 2026 프로그램</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">신규 배선 도체 · IEDM 21-2 · Nature</span>
+    <h3>Cu 이후 후보가 넓어진다: TSMC의 PtCoO₂, 스탠퍼드·TSMC의 NbP</h3>
+    <p>TSMC와 국립대만대는 고배향 PtCoO₂ 박막을 BEOL 도체로 제안하고 선폭 10nm까지의 스케일링을 Cu/배리어 구조와 비교합니다(12/15 발표 예정, 수치는 초록에 없음). PtCoO₂는 Pt 층과 CoO₂ 층이 번갈아 쌓인 델라포사이트 산화물로, 층 방향 전도가 매우 좋은 물질로 알려져 있습니다. 배향 제어가 곧 저항이므로 증착과 결정성 확보가 핵심 과제가 됩니다.</p>
+    <p>별개로, 11월 25일 Nature에 실린 스탠퍼드·SLAC·TSMC의 니오븀 인화물(NbP) 나노리본 연구가 이번 주 업계 매체에서 다시 조명됐습니다. 폭 5~6nm, 두께 약 1.5nm 리본에서 상온 비저항 약 18±4.1 µΩ·cm(단면적 약 9nm²)를 얻었고, Cu와 반대로 폭이 좁아질수록 비저항이 내려갔습니다. 위상 준금속의 표면 전도가 지배하기 때문이라는 설명입니다. 두 건 모두 연구 단계이며 집적 공정과 신뢰성은 미검증입니다.</p>
+    <p class="src">출처: <a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf">IEDM 2026 프로그램</a> · <a href="https://news.stanford.edu/stories/2026/11/energy-efficient-semimetals-copper-wires-computer-chips">Stanford News</a> · <a href="https://chipdispatch.com/articles/6-nm-nbp-wires-reverse-copper-s-resistance-trend-as-they-shrink">Chip Dispatch</a> · <a href="https://semiengineering.com/chip-industry-week-in-review-167/">Semiconductor Engineering(12/11)</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">BSPDN · IEDM 21-4, 21-5, 21-6, 3-5</span>
+    <h3>삼성전자 2nm BSPDN, 직접 후면 콘택으로 양산성 제시</h3>
+    <p>삼성전자는 2nm GAA 플랫폼에서 직접 후면 콘택(DBC) 방식 BSPDN을 발표합니다. 초록 기준으로 후면 콘택 오버레이 열화를 57% 줄였고, 전면 전력망(FSPDN) 대비 로직 밀도 지표 0.92배에서 속도 8% 향상 또는 전력 15% 절감을 보고합니다(0.92배는 면적 축소로 읽히지만 초록만으로는 단정하기 어렵습니다). 같은 세션에서 베이징대는 BSPDN의 3차원 열 특성(100nm 미만 박막에서 포논 탄도 수송, 후면 Cu 배선 열전도 최대 400 W/m·K)을, SUSS MicroTec·imec은 후면 나노 배선용 접합에서 접합 후 리소 왜곡 5nm 미만, 본딩 오버레이 100nm 미만을 발표합니다.</p>
+    <p>한 걸음 더 나간 제안도 있습니다. 국민대·USC·POSTECH·구글은 전력뿐 아니라 클럭과 일부 신호선까지 후면으로 돌리면 전력-지연 곱(PDP)이 20.3% 개선된다고 발표합니다. TSMC A14 플랫폼 논문에는 SoIC 본드 피치 4.5µm가 포함됩니다.</p>
+    <p class="plain"><b>용어</b> BSPDN은 전력선을 웨이퍼 뒷면으로 옮겨 앞면을 신호선에 내주는 구조입니다. 클럭은 칩 전체가 박자를 맞추는 기준 신호, PDP는 소비 전력과 지연 시간을 곱한 효율 지표(작을수록 좋음)입니다.</p>
+    <p class="src">출처: <a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf">IEDM 2026 프로그램</a> · <a href="https://semihub.io/en/blog/iedm-2026-guide.html">SemiHub IEDM 분석</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">BSPDN · 수출통제</span>
+    <h3>미 BIS, BSPDN 설계 SW·제조 기술을 전 세계 허가 대상으로</h3>
+    <p>미국 상무부 산업안보국(BIS)이 12월 11일 잠정 최종 규칙을 제출했습니다. BSPDN 칩 개발용 EDA 소프트웨어와 제조 기술·공정 데이터의 수출·재수출·국내 이전에 허가가 필요해지며, 대상 지역은 전 세계입니다. 미국 정부 용도(GOV)와 A:5 그룹 동맹국 대상 전략무역허가(STA) 예외는 유지됩니다. 완성 칩이 아니라 설계 도구와 기술이 대상입니다. 발효는 12월 15일, 의견 수렴은 2027년 2월 13일까지입니다. 대형 헬륨 냉동기 등 양자 관련 3개 품목도 함께 지정됐습니다.</p>
+    <p>한국이 예외 범위에 드는지, 장비·공정 레시피가 어디까지 "제조 기술"로 해석되는지는 규칙 원문 확인이 필요합니다. 이 항목은 2차 보도를 근거로 정리했습니다.</p>
+    <p class="src">출처: <a href="https://aiweekly.co/alerts/us-puts-worldwide-license-on-quantum-backside-power-tech">AI Weekly(Bloomberg 인용, 12/11)</a> · <a href="https://tokenpost.com/news/regulation/73546">TokenPost(12/11)</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">배선 신뢰성 · 보이드 · IEDM 27-2</span>
+    <h3>TSMC, 저주파 노이즈로 보이드 핵생성을 저항 변화보다 먼저 포착</h3>
+    <p>TSMC가 저주파 노이즈(LFN) 기반 신뢰성 모델링 논문을 발표합니다. BEOL 다중 링크 배선에서 저항 변화가 1.1% 미만인 시점에 노이즈 전력 스펙트럼 밀도(PSD)가 100배 넘게 뛰는 현상을 초기 보이드 핵생성의 표지로 제시하고, 활성화 에너지 1.46 eV를 추출했습니다. 통상의 EM 시험은 저항이 수 % 이상 변해야 불량으로 잡히는데, 그보다 훨씬 이른 단계의 신호를 쓴다는 점이 핵심입니다. 같은 논문에서 게이트 산화막 면적 스케일링에도 같은 방법을 적용합니다. 측정 구조와 주파수 대역, 보이드 크기와 PSD의 정량 관계는 본문 공개 후 확인할 부분입니다.</p>
+    <p class="plain"><b>용어</b> LFN은 일정한 전류를 흘릴 때 전압이 낮은 주파수 대역에서 미세하게 흔들리는 현상입니다. PSD는 그 흔들림의 세기를 주파수별로 나타낸 값이고, 결함이 전자를 잡았다 놓는 과정이 많아질수록 커집니다.</p>
+    <p class="src">출처: <a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf">IEDM 2026 프로그램(Session 27)</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">하이브리드 본딩</span>
+    <h3>HBM 적용은 늦어지고, 저온 접합과 규제가 새 변수로</h3>
+    <ul class="tight">
+      <li><b>파티클이 최대 난제.</b> 베스트본 진호태 대표는 12월 9일 "TC 본딩은 약 1.5µm 입자를 허용하지만 하이브리드 본딩은 500nm 수준 입자도 수율에 영향을 준다"고 설명했습니다. 다이싱에서 생긴 입자가 접합면에 끼면 주변이 들떠 보이드가 됩니다. 플라즈마 다이싱은 해법이지만 웨이퍼당 세정 2시간 이상, 5단계 공정이라 양산성이 낮다는 지적입니다. 디일렉은 양산 적용 시점이 HBM4에서 HBM5로 밀렸고, SK하이닉스는 HBM4E 적용이 어렵다는 입장, 삼성전자는 일부 사업화를 추진하되 주력은 TC 본딩을 유지할 가능성이 높다고 전했습니다. CMP와 플라즈마 표면 활성화도 과제로 꼽혔습니다.</li>
+      <li><b>일본 NEDO·RaaS, 200℃ 이하 300mm 무보이드 접합.</b> 직접 접합 3D 적층용 장비·소재·다이싱·평가 소자 기반 기술을 개발했고 저저항 하이브리드 본딩 결과도 보고했습니다. 통상 350~400℃인 후속 열처리 온도를 낮추면 메모리 등 열에 약한 소자에 적용 폭이 넓어집니다.</li>
+      <li><b>중국, 웨이퍼 본딩 기반 3D 낸드 설계 기술 수출 제한 추진.</b> 수출 금지·제한 기술 목록 개정안에 저장 밀도 8Gb/mm² 이상, I/O 속도 1.5Gbps 이상, 또는 웨이퍼 본딩을 쓰는 3D 낸드 설계 기술이 포함됐다는 보도입니다. 삼성전자·SK하이닉스가 YMTC와 맺은 것으로 알려진 특허 라이선스가 영향을 받을 수 있습니다. <span class="flag">초안·보도</span>중국 상무부 공식 확인은 없습니다.</li>
+      <li><b>IEDM 발표.</b> 소니는 6µm 피치 Cu-Cu 하이브리드 본딩 이미지센서, CEA-Leti·ST는 5µm 피치 D2W 하이브리드 본딩으로 GaN 소자를 300mm BiCMOS BEOL 위에 올린 결과를 냅니다.</li>
+    </ul>
+    <p class="src">출처: <a href="https://www.thelec.kr/news/articleView.html?idxno=66582">디일렉(12/9)</a> · <a href="https://www.digitimes.com/news/a20261210VL228/nedo-3d-12-inch-semiconductors-development.html">DIGITIMES(12/10)</a> · <a href="https://www.trendforce.com/news/2026/12/07/news-china-weighs-3d-nand-bonding-tech-export-curbs-potentially-affecting-samsung-sk-hynixs-ymtc-patent-deals">TrendForce(12/7)</a> · <a href="https://semihub.io/en/blog/iedm-2026-guide.html">SemiHub IEDM 분석</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">증착 설비 · 장비 투자</span>
+    <h3>신규 증착 장비 발표는 없었고, 투자 전망이 크게 상향</h3>
+    <p>이번 주 SEMICON Japan(12/9~11)에서 PVD·ALD·CVD 신제품으로 확인된 발표는 찾지 못했습니다. 대신 증착 장비 수요의 바탕이 되는 투자 전망이 올라갔습니다. SEMI 연말 전망의 세부 수치는 다음과 같습니다.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>구분</th><th class="num">2026년</th><th class="num">2027년</th><th class="num">2028년</th></tr></thead>
+        <tbody>
+          <tr><td>전체 장비 매출</td><td class="num">$182B (+35.1%)</td><td class="num">$240B</td><td class="num">$279B</td></tr>
+          <tr><td>전공정(WFE)</td><td class="num">$156.7B (+34.1%)</td><td class="num">+32.0%</td><td class="num">$239.6B</td></tr>
+          <tr><td>파운드리·로직용</td><td class="num">$80.4B (+22.6%)</td><td class="num">+29.0%</td><td class="num">$123.4B</td></tr>
+          <tr><td>D램용</td><td class="num">$46.1B (+65.0%)</td><td class="num">+43.2%</td><td class="num">$78.8B</td></tr>
+          <tr><td>낸드용</td><td class="num">$16.6B (+56.3%)</td><td class="num">$20.0B</td><td class="num">$20.8B</td></tr>
+          <tr><td>조립·패키징</td><td class="num">$7.7B (+25.8%)</td><td class="num">+25.0%</td><td class="num">$11.2B</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>2028년 전망치는 7월 대비 495억 달러 높아졌습니다. 3분기 장비 출하액은 약 490억 달러(+45%)로 분기 최대였고 중국 비중이 약 35%였습니다. 국내에서는 원익IPS가 2027년 생산 가능 물량 대부분의 공급 계약을 사실상 마무리했다는 보도(12/3)가 있었습니다. 삼성전자 P5 설비 발주 본격화가 배경으로 언급됩니다.</p>
+    <p class="src">출처: <a href="https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports">SEMI 보도자료(12/9)</a> · <a href="https://www.techtimes.com/articles/332505/20261211/semicon-japan-2026-semi-lifts-2028-chip-equipment-forecast-279-billion-22-since-july.htm">Tech Times(12/11)</a> · <a href="https://semiengineering.com/chip-industry-week-in-review-167/">Semiconductor Engineering(12/11)</a> · <a href="https://www.etnews.com/20261203000104">전자신문(12/3)</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">기타 박막·BEOL 논문</span>
+    <h3>IEDM의 BEOL 호환 박막 관련 발표</h3>
+    <ul class="tight">
+      <li>화중과기대·시뎬대: ALD BeO를 BEOL 방열막으로 사용. 열전도도 10.79 W/m·K로 비정질 SiO₂의 7.7배 (25-4).</li>
+      <li>중국과학원: IGZO 트랜지스터의 Ru 소스/드레인 콘택. 콘택 길이 10nm에서 접촉 비저항 6.32×10⁻⁸ Ω·cm² (25-3).</li>
+      <li>삼성전자: D램 셀 구조를 응용한 온칩 MIM 커패시터. MOS 커패시터 대비 용량 200배 이상, 파괴 전계 7 MV/cm 초과 (27-4). 3D 적층 AI 칩의 전원 안정화용입니다.</li>
+    </ul>
+    <p class="src">출처: <a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf">IEDM 2026 프로그램</a></p>
+  </div>
+</section>
+
+<section id="fields">
+  <div class="sec-head"><span class="eyebrow">03</span><h2>분야별 정리</h2></div>
+
+  <div class="item">
+    <span class="tag">첨단 로직 · 리소그래피</span>
+    <h3>A14와 2nm 3세대, 그리고 High-NA의 실전 투입</h3>
+    <p>TSMC는 IEDM에서 A14 플랫폼을 공개합니다. 2세대 나노시트 기반으로 N2 대비 속도 10~15% 향상, 전력 25~30% 절감, 밀도 약 20% 증가, SRAM 셀 0.017µm² 미만이며 양산은 2028년입니다. 삼성전자는 3세대 2nm GAA의 개선 결과를, 인텔은 CFET용 게르마늄 나노리본 PMOS를 발표합니다. 인텔은 이번 주 14A 공정의 SRAM 수율이 기대보다 좋고 결함 밀도가 낮아지고 있다고 밝혔고, 외부 파운드리 웨이퍼 매출은 2029년으로 예상했습니다. imec·TSMC·ASML은 300mm 웨이퍼에 집적한 단층 WSe₂ p형 트랜지스터의 BTI(전압·온도 스트레스에 따른 문턱전압 변동) 평가를 처음 내놓습니다. Ru 18nm 피치 결과까지 합치면, High-NA EUV가 트랜지스터보다 배선 최하층에서 먼저 쓰임새를 증명하는 흐름입니다.</p>
+    <p class="plain"><b>용어</b> GAA는 게이트가 채널을 사방에서 감싸는 트랜지스터, CFET은 n형과 p형 트랜지스터를 위아래로 쌓는 차세대 구조입니다. SRAM은 칩 안의 고속 임시 기억 회로로, 셀 크기가 공정 밀도의 대표 지표입니다.</p>
+    <p class="src">출처: <a href="https://semiwiki.com/events/376230-iedm-2026-reveals-new-paths-to-faster-more-efficient-ai/">SemiWiki</a> · <a href="https://semihub.io/en/blog/iedm-2026-guide.html">SemiHub</a> · <a href="https://semiengineering.com/chip-industry-week-in-review-167/">Semiconductor Engineering(12/11)</a> · <a href="https://www.blog.baldengineering.com/2026/12/iedm-2026-imec-advances-300-mm.html">BALD Engineering</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">메모리</span>
+    <h3>계약가는 오르고 현물은 꺾이고</h3>
+    <p>삼성전자가 4분기 D램 계약가를 전 분기보다 약 20% 올렸다는 보도가 나왔습니다(전자신문 12/7, 업계발). HBM과 서버 D램 인상 폭이 특히 컸습니다. 번스타인은 2027년 HBM4 가격이 Gb당 4~5달러로 올해의 약 2배, HBM 출하량은 용량 기준 약 50% 증가할 것으로 봤습니다. 동시에 낸드는 6개월 안, D램은 12개월 안에 가격 정점에 이르고 2028년부터 정상화된다고 전망했습니다. <span class="flag">전망</span>트렌드포스는 SK하이닉스의 HBM 평균판매가가 2027년 1분기 GB당 19.0달러로 범용 D램(18.6달러)을 다시 앞설 것으로 추정했습니다. 현물 시장에서는 DDR4·DDR5 가격이 한 주 사이 2~4% 내렸습니다.</p>
+    <p>수요 구성도 바뀌고 있습니다. 트렌드포스는 HBM 수요에서 엔비디아 비중이 2026년 55%에서 2027년 42%로 내려가고 브로드컴 등 ASIC 진영이 늘 것으로 봅니다. 공급 쪽에서는 옴디아가 YMTC의 낸드 웨이퍼 투입량이 2027년 4분기까지 거의 두 배로 늘어 SK하이닉스를 넘을 것으로 전망했습니다. IEDM에서는 SK하이닉스의 4F² 수직 게이트 무커패시터 D램(85℃ 유지 시간 170초)과 12단 HBM4 테스트 비히클(휨·갭필 대응), imec의 HBM 주변 로직 분리 구조(20단 적층 계산, 비트 밀도 1.42배)가 발표됩니다.</p>
+    <p class="src">출처: <a href="https://www.etnews.com/20261207000341">전자신문(12/7)</a> · <a href="https://m.inews24.com/v/2035321">아이뉴스24(12/9)</a> · <a href="https://www.tokenpost.kr/news/tech/450461">토큰포스트(트렌드포스 인용)</a> · <a href="https://www.vlsi.kr/ko/memory-two-markets-spot-vs-contract-ko/">VLSI.kr</a> · <a href="https://www.vlsi.kr/en/daily-silicon-2026-12-11-en/">Daily Silicon(12/11)</a> · <a href="https://semihub.io/en/blog/iedm-2026-guide.html">SemiHub</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">첨단 패키징</span>
+    <h3>패널·유리·기판 증설이 한꺼번에</h3>
+    <p>SEMICON Japan에서 라피더스는 대형 사각 RDL 패널 기반 멀티 다이 조립체를 선보였습니다. DNP는 430억 엔을 들여 유리 코어 기판 공장을 짓고 2028년 TGV 기판 생산을 시작합니다. 레조낙·NEDO는 10µm 피치 범프 접합과 1/1µm 선폭/간격 배선, 140mm 각 기판 결과를 보고했고, 니콘과 Deca는 다이 위치 틀어짐을 마스크리스 노광으로 보정하는 협력을 맺었습니다. AT&S는 미국 하이퍼스케일러와 4억 달러 넘는 기판 증설 계약을, SK하이닉스는 말레이시아 메모리 패키징·테스트 거점(2028년 목표)을 검토 중입니다. HBM 쪽 하이브리드 본딩이 늦어지는 동안 기판과 인터포저 쪽 투자가 먼저 움직이는 모습입니다.</p>
+    <p class="src">출처: <a href="https://semiengineering.com/chip-industry-week-in-review-167/">Semiconductor Engineering(12/11)</a> · <a href="https://japan.co.jp/e/reports/rapidus-600mm-panel-chiplet-advanced-ai-semiconductor-packaging-2026.html">Japan.co.jp(12/12)</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">기업 동향</span>
+    <h3>TSMC 독주, 삼성 파운드리 반등 조짐, 엔비디아는 규제 리스크</h3>
+    <p>TSMC의 11월 매출은 5,619억 대만달러로 전년 대비 63.5% 늘었습니다. 트렌드포스 집계 3분기 파운드리 점유율은 TSMC 74%, 삼성전자 5.4%(매출 34.3억 달러, +5.2%), SMIC는 31.9억 달러로 격차가 0.3%p까지 좁혀졌습니다. 삼성 파운드리 매출을 끌어올린 것은 자사 HBM4용 4nm 베이스다이로, 메모리 호황이 파운드리 가동률로 이어지는 구조입니다.</p>
+    <p>엔비디아는 젠슨 황 CEO가 12월 10일 하원 정보위 비공개 청문회에서 자사 칩이 중국으로 우회 유입됐다고 인정했고, 지역 클라우드 업체에 판 시스템의 소유권을 엔비디아가 유지하며 정기 점검하는 방식으로 바꾸겠다고 밝혔습니다. 지연 제출한 분기 보고서에는 수출통제 관련 제재 가능성과 대배심 소환장, 내부통제 취약점이 담겼습니다. 같은 날 필라델피아 반도체 지수는 4.69% 내렸습니다. 인텔은 서버 CPU 수요로 Intel 3 생산을 늘리고 있습니다.</p>
+    <p class="src">출처: <a href="https://www.vlsi.kr/en/daily-silicon-2026-12-11-en/">Daily Silicon(12/11)</a> · <a href="https://www.newspim.com/news/view/20261210001131">뉴스핌(12/10)</a> · <a href="https://semiengineering.com/chip-industry-week-in-review-167/">Semiconductor Engineering(12/11)</a> · <a href="https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-11">Distill 주간 브리핑(12/11)</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">시장 · 투자 · 정책</span>
+    <h3>수출통제가 칩에서 기술·장비·설계로 번진다</h3>
+    <p>BSPDN 규칙 외에도 미 의회는 국방수권법 최종안에 수출통제 법안 3건을 담아 통과시킬 전망입니다(블룸버그 12/9). 엔비디아의 AI 칩과 ASML의 장비 대중 판매를 더 조이는 내용이며, 중국은 대응 조치를 예고했습니다. ASML은 액침 DUV 수출을 추가 제한할 수 있는 MATCH 법안에 우려를 표했고 네덜란드 통상장관이 워싱턴에서 반대 로비 중입니다. 중국은 한편으로 2023년 통제 이후 처음으로 대미 갈륨 선적을 승인했고, 다른 한편으로 3D 낸드 본딩 설계 기술을 수출 제한 목록에 넣으려 합니다. 양쪽 모두 완제품보다 기술과 공정 노하우를 통제 단위로 삼기 시작했다는 점이 이번 주의 변화입니다.</p>
+    <p class="src">출처: <a href="https://www.bloomberg.com/news/newsletters/2026-12-09/us-export-controls-on-advanced-chips">Bloomberg(12/9)</a> · <a href="https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals">CSET(12/9)</a> · <a href="https://semiengineering.com/chip-industry-week-in-review-167/">Semiconductor Engineering(12/11)</a></p>
+  </div>
+
+  <div class="item">
+    <span class="tag">장비 · 소재 전반</span>
+    <h3>SEMICON Japan 50회: 계측·테스트·소재 발표</h3>
+    <p>IBM과 Nearfield Instruments는 IBM의 0.7nm급 적층 트랜지스터 구조용 3D 계측 협력을 발표했습니다. 어드반테스트는 AI 기반 테스트 데이터 분석 플랫폼과 다이 단위 프로버를, DISCO는 300mm SiC 연마·레이저 슬라이싱 장비를 내놨습니다. 후지필름은 첨단 패키징용 필름형 감광성 폴리이미드 샘플 생산을 시작했는데, 파티클 저감이 목적입니다. 시놉시스는 AI 대리 모델과 GPU 가속을 넣은 TCAD 신버전을 공개했습니다. SEMI 전망에서 테스트 장비가 2026년 +50.8%로 D램 다음으로 높은 것과 맞물려, 수율과 불량 관리 쪽 투자가 두드러진 한 주였습니다.</p>
+    <p class="src">출처: <a href="https://semiengineering.com/chip-industry-week-in-review-167/">Semiconductor Engineering(12/11)</a> · <a href="https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports">SEMI(12/9)</a></p>
+  </div>
+</section>
+
+<section id="deep">
+  <div class="sec-head"><span class="eyebrow">04</span><h2>기술 심층 한 꼭지</h2></div>
+  <div class="deep">
+    <h3>왜 Ru를 "채우지 않고 깎는가": 세미다마신과 18nm 피치의 의미</h3>
+
+    <p><b>출발점은 Cu의 한계입니다.</b> Cu는 벌크 비저항(약 1.7 µΩ·cm)이 낮지만 전자의 평균자유행로가 약 40nm로 깁니다. 선폭이 그보다 좁아지면 전자가 표면과 결정립계에 부딪히는 빈도가 급증해 비저항이 치솟습니다. 여기에 Cu는 절연막으로 확산하므로 TaN 배리어와 라이너가 필수인데, 이 층들은 두께를 더 줄이기 어렵습니다. 선폭 10nm 안팎에서는 단면의 상당 부분을 전기가 잘 안 통하는 층이 차지하게 됩니다.</p>
+
+    <p><b>Ru는 벌크에서는 Cu보다 나쁜 도체입니다(약 7.1 µΩ·cm).</b> 하지만 평균자유행로가 약 6~7nm로 짧아 좁은 선에서도 비저항이 덜 오르고, 절연막으로 잘 확산하지 않아 배리어를 없애거나 아주 얇게 할 수 있습니다. 응집 에너지가 커서 일렉트로마이그레이션에도 강합니다. 결과적으로 어느 선폭 아래에서는 "선 전체가 도체인 Ru"가 "배리어에 둘러싸인 Cu"보다 저항이 낮아집니다.</p>
+
+    <p><b>공정 방식도 뒤집힙니다.</b> Cu는 건식 식각이 사실상 안 되기 때문에 절연막에 홈을 먼저 파고 금속을 채운 뒤 CMP로 갈아내는 다마신을 써 왔습니다. Ru는 산소계 플라즈마로 휘발성 산화물을 만들어 깎을 수 있어 순서를 바꿀 수 있습니다.</p>
+
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th></th><th>듀얼 다마신 (Cu)</th><th>세미다마신 / 직접식각 (Ru)</th></tr></thead>
+        <tbody>
+          <tr><td>순서</td><td>절연막 식각 → 배리어·라이너·시드 증착 → 도금 → CMP</td><td>비아 채움과 함께 블랭킷 금속 증착 → 금속 식각 → 선 사이를 절연막 또는 에어갭으로 채움</td></tr>
+          <tr><td>증착 요구</td><td>좁고 깊은 홈 안을 빈틈없이 덮는 단차 피복성</td><td>평탄한 면에서의 막질: 결정립 크기, 불순물, 열처리 후 비저항</td></tr>
+          <tr><td>좁은 선의 결정립</td><td>홈 폭에 갇혀 작아짐</td><td>넓은 막에서 키운 뒤 깎으므로 상대적으로 큼</td></tr>
+          <tr><td>종횡비</td><td>채움 한계로 높이기 어려움</td><td>선을 높게 세워 저항을 낮추기 쉬움 (AR 4~6 보고)</td></tr>
+          <tr><td>커패시턴스 대책</td><td>low-k 절연막</td><td>에어갭 적용이 쉬움</td></tr>
+          <tr><td>새 난제</td><td>배리어 스케일링, 보이드 없는 채움</td><td>금속 식각 선택비, 측벽 손상, LER, 높은 선의 쓰러짐</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><b>증착 관점에서 보면</b> 승부처가 "홈을 얼마나 잘 채우나"에서 "평판 위에 얼마나 좋은 막을 까나"로 옮겨 갑니다. 블랭킷 막의 결정립 크기와 배향, 하부층과의 밀착, 열처리 뒤 비저항이 곧 선 저항이 됩니다. 스퍼터링 막질 제어가 다시 중요해지는 대목입니다. 반면 비아는 여전히 채워야 하므로, 비아 바닥 계면 저항과 선택 증착은 별도 과제로 남습니다.</p>
+
+    <p><b>이번 결과가 더한 것은 패터닝입니다.</b> 지금 양산에 쓰는 0.33 NA EUV로는 20nm 아래 피치를 한 번에 찍기 어려워 여러 번 나눠 노광해야 하고, 그 과정에서 선 간격이 틀어집니다. 0.55 NA 한 번 노광으로 18nm 피치를 찍고 1.2mm 길이에서 단선·단락이 없었다는 것은, 세미다마신의 약점으로 꼽히던 패터닝 복잡도를 줄일 길을 보였다는 뜻입니다. 얇은 금속산화물 레지스트와 건식 현상은 High-NA의 얕은 초점 심도와 패턴 쓰러짐에 대응하는 선택입니다. imec은 앞선 연구에서 18nm 피치, 종횡비 6 조건의 평균 선 저항 약 240 Ω/µm, 종횡비 4에서 TDDB 수명 10년 이상 외삽을 보고한 바 있습니다.</p>
+
+    <p class="plain"><b>회로 쪽에서 왜 중요한가</b> 신호가 배선을 지나는 시간은 대략 저항(R)과 커패시턴스(C)의 곱에 비례합니다. 이를 RC 지연이라 부릅니다. 트랜지스터가 아무리 빨라져도 최하층 배선의 R이 커지면 칩 전체가 느려지고 전력이 열로 샙니다. 표준 셀은 논리 회로의 기본 블록이고, M0·M1은 그 셀 안팎을 잇는 가장 가는 배선층입니다. 이 층의 피치가 줄어야 셀이 작아집니다.</p>
+
+    <p><b>남은 질문.</b> 사전 자료에는 정규화된 저항 분포만 있고 절대값, 비아 저항, EM·TDDB 데이터가 없습니다. 높은 종횡비 Ru 선의 기계적 안정성, Ru 원료 가격, 그리고 0.33 NA 다중 패터닝 대비 웨이퍼당 비용도 판단 기준입니다. 12월 15일 발표와 질의응답에서 이 부분이 얼마나 채워지는지가 관전 포인트입니다.</p>
+
+    <p class="src">출처: <a href="https://www.etnews.com/20261207000270">전자신문(12/7)</a> · <a href="https://www.blog.baldengineering.com/2026/12/iedm-2026-imec-samsung-asml-and-lam.html">BALD Engineering(12/9)</a> · <a href="https://ieeexplore.ieee.org/iel8/11074448/11075350/11075408.pdf">imec, 18~26nm 피치 2층 세미다마신 논문(IEEE)</a> · <a href="https://www.imec-int.com/en/articles/view-logic-technology-roadmap">imec 로직 로드맵 해설</a>. Cu·Ru의 벌크 비저항과 평균자유행로는 널리 인용되는 문헌값입니다.</p>
+  </div>
+</section>
+
+<section id="next">
+  <div class="sec-head"><span class="eyebrow">05</span><h2>다음 주 주목할 일정</h2></div>
+  <dl class="cal">
+    <dt>12/12~16</dt>
+    <dd><b>IEEE IEDM 2026</b> (샌프란시스코). 12/14 개막·기조연설, 오후에 TSMC A14(3-2)와 후면 클럭·신호 배선(3-5).</dd>
+    <dt>12/15 (화)</dt>
+    <dd><b>IEDM Session 21 "BEOL, Thermal and Packaging"</b> 현지 14:00, 한국 시간 12/16 07:00. Ru 18nm 피치(21-1), PtCoO₂(21-2), 삼성 BSPDN(21-4), 후면 접합 왜곡(21-6). TSMC LFN 보이드 논문(27-2)과 삼성 HBM 수명 예측(27-1)은 Session 27에 있습니다.</dd>
+    <dt>12/15 (화)</dt>
+    <dd><b>미 BIS BSPDN·양자 수출통제 규칙 발효.</b> 의견 수렴은 2027년 2월 13일까지.</dd>
+    <dt>12/17 (목)</dt>
+    <dd><b>마이크론 분기 실적 발표</b>(보도 기준 일정). 메모리 정점 논쟁의 첫 확인 지점입니다.</dd>
+    <dt>12/17 (목)</dt>
+    <dd><b>디일렉 "2027 반도체 12대 핵심 기술 전망 콘퍼런스"</b> (서울 포스코타워역삼). 하이브리드 본딩 장비 발표 포함.</dd>
+    <dt>일정 미정</dt>
+    <dd><b>미 국방수권법 최종 표결.</b> 수출통제 법안 3건 포함 여부.</dd>
+    <dt>12/21~</dt>
+    <dd>IEDM 온디맨드 시청 개시.</dd>
+    <dt>이후</dt>
+    <dd>CES 2027(1/6~9), ISSCC(2/14~18), SEMICON Korea(2/17~19), SPIE Advanced Lithography(2/21~25).</dd>
+  </dl>
+  <p class="src">출처: <a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf">IEDM 프로그램</a> · <a href="https://semiengineering.com/chip-industry-week-in-review-167/">Semiconductor Engineering</a> · <a href="https://millionminer.com/news/ai-hardware-update-december-2026">MillionMiner(실적 일정)</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=66582">디일렉</a></p>
+</section>
+
+<footer>
+  <p>작성 기준일 2026-12-12. IEDM 관련 수치는 발표 전 프로그램 초록과 사전 보도에서 가져왔으며 발표 내용과 다를 수 있습니다. "보도", "전망", "초안"으로 표시한 내용은 회사나 정부의 공식 발표가 아닙니다.</p>
+  <p>이 요약은 정보 제공용이며 투자 판단을 위한 의견이 아닙니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
