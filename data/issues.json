@@ -54,31 +54,33 @@
       "title": "반도체 데일리 브리핑 2026-12-12",
       "url": "reports/daily-2026-12-12.html",
       "summary": [
-        "미국이 후면전력공급(BSPD) 설계 소프트웨어와 공정 기술을 전 세계 대상 수출허가 품목으로 지정했습니다.",
-        "IEDM 2026 개막: Ru 직접식각 배선, 삼성 2nm BSPDN, TSMC A14가 BEOL 관점의 주요 발표입니다.",
-        "HBM 하이브리드 본딩은 파티클 문제로 HBM5까지 본격 적용이 밀리는 분위기입니다."
+        "IEDM 2026 프로그램에서 배선 관련 발표 4건(BSPDN 열 특성, 저왜곡 웨이퍼 본딩, Mo MOL 콘택, HBM4 패키지 응력)을 추가로 확인했습니다.",
+        "ULVAC이 패널 레벨 패키징용 Ti/Cu 시드 스퍼터 장비 2종을 예고했고, 후성은 일본 스텔라케미파에 무수불산을 5년간 공급합니다.",
+        "마이크론이 1γ 공정 차량용 LPDDR6 샘플을 출하했고, 인텔은 14A 결함 밀도가 빠르게 내려가고 있다고 밝혔습니다."
       ],
       "items": [
-        "미 상무부, 후면전력공급(BSPD) 설계 SW·공정 기술에 수출허가 요건 신설",
-        "IEDM 2026 개막 — BEOL 관련 주요 발표 미리보기",
-        "HBM 하이브리드 본딩, 파티클 제어가 발목",
-        "TSMC 11월 매출 전년 대비 63.5% 증가",
-        "HBM 수요처 다변화 — 엔비디아 비중 하락 전망",
-        "엔비디아 칩 중국 유출 인정, 미 의회 장비 수출규제 법안",
-        "수출은 사상 최대 흐름, AI 투자 자금조달 우려로 반도체 심리 급랭"
+        "ULVAC, 패널 기판용 스퍼터링·애싱 장비 예고 — 310mm 각형과 510×515mm 대응",
+        "후성, 일본 스텔라케미파에 무수불산 5년 공급 — 일본 WF6 업체는 텅스텐 조달난",
+        "2nm 이후 BSPDN 로직의 3차원 열 특성 측정과 열 모델 재구성 (논문 21-5)",
+        "Low Post Assembly Distortion Bonding Technology Enabling Advanced Backside Nano Interconnects (논문 21-6)",
+        "First Demonstration of n-Ge (111)/p-Ge (110) Hetero-Oriented Ge CFETs for 6T SRAM bit-cell with Advanced Ru/Mo MOL Contacts (논문 33-3)",
+        "Addressing Thermal and Mechanical Challenges in Advanced Packaging for High Bandwidth Memory (논문 39-5)",
+        "마이크론, 1γ 공정 차량용 LPDDR6 인증 샘플 출하",
+        "SK하이닉스, 말레이시아에 범용 메모리 후공정 거점 신설 결정",
+        "샌디스크 “소비자 수요 두세 달째 약세”, 2027년 소비자용 낸드 수요는 정체 전망",
+        "인텔: 14A 결함 밀도 “22nm 이후 가장 빠른 하락”, EMIB-T 첫 고객 테이프아웃"
       ],
       "tags": [
         "BSPDN",
-        "수출통제",
-        "Ru 배선",
-        "세미다마신",
-        "High-NA EUV",
         "하이브리드 본딩",
+        "Mo 콘택",
         "HBM",
-        "보이드",
-        "CMP",
-        "TSMC",
-        "엔비디아",
+        "증착 장비",
+        "스퍼터링",
+        "첨단 패키징",
+        "WF6",
+        "LPDDR6",
+        "인텔 14A",
         "메모리 가격",
         "IEDM"
       ]
