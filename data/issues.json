@@ -1,6 +1,45 @@
 {
   "issues": [
     {
+      "date": "2026-12-14",
+      "kind": "일간",
+      "title": "반도체 데일리 브리핑 2026-12-14",
+      "url": "reports/daily-2026-12-14.html",
+      "summary": [
+        "BSPD 기술 수출통제 12/15 발효를 앞두고 한국은 허가 예외(STA) 대상, 대만은 개별 허가라는 해석이 나왔고, 미 하원 국방수권법안에는 하이브리드 본딩·TC 본딩 장비가 규제 품목으로 명시됐습니다.",
+        "IEDM 2026 초록에서 후면 클록·신호 배선, 2µm 미만 피치 하이브리드 본딩 기반 HBM 구조, 후면 산화물 TFT 전압 레귤레이터, 소니의 6µm 피치 Cu-Cu 칩 온 웨이퍼 접합을 새로 확인했습니다.",
+        "3분기 HBM 점유율은 SK하이닉스 44%, 삼성전자 35%, 마이크론 21%로 1·2위 격차가 9%p로 줄었습니다."
+      ],
+      "items": [
+        "BSPD 수출통제 12/15 발효 — “한국은 허가 예외 대상, 대만은 개별 허가” 해석",
+        "미 하원 국방수권법안의 MATCH 법 수정안, 하이브리드 본딩·TC 본딩 장비를 명시 — 법안 처리는 정체",
+        "Beyond Backside Power: Backside Clock and Signal Routing for PPA Improvement in Angstrom Nodes (논문 3-5)",
+        "Peripheral disaggregation enabling (n)Array+(1) CMOS stack towards low-power HBM evolution (논문 11-3)",
+        "First Experimental Demonstration of Backside On-Chip Power Delivery Architecture on Advanced FinFET: Backside Metal Oxide TFTs, 8:1 Integrated Voltage Regulator, and System-Level Assessment (논문 12-4)",
+        "Scalable CMOS Image Sensor Architecture Utilizing Advanced Chip-on-Wafer Stacking (논문 36-1)",
+        "3분기 HBM 점유율: SK하이닉스 44%, 삼성전자 35%, 마이크론 21% — 격차 33%p에서 9%p로",
+        "미국 D램 반독점 집단소송, 3사 서면에서 범용 D램 전략 드러나",
+        "첨단 패키징 시장 2031년 1,200억 달러 전망 — 한국 OSAT 점유율은 4.3%",
+        "SMIC 공동 창업자 “중국 첨단 공정, TSMC에 5~6년 뒤처져 … 격차 벌어지는 중”"
+      ],
+      "tags": [
+        "BSPDN",
+        "수출통제",
+        "하이브리드 본딩",
+        "TC 본딩",
+        "후면 신호 배선",
+        "HBM",
+        "IVR",
+        "산화물 TFT",
+        "이미지센서",
+        "첨단 패키징",
+        "CoWoS",
+        "D램",
+        "SMIC",
+        "IEDM"
+      ]
+    },
+    {
       "date": "2026-12-12",
       "kind": "주간",
       "title": "반도체 주간 요약 2026-12-12",
