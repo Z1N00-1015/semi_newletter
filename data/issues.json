@@ -1,6 +1,44 @@
 {
   "issues": [
     {
+      "date": "2026-12-15",
+      "kind": "일간",
+      "title": "반도체 데일리 브리핑 2026-12-15",
+      "url": "reports/daily-2026-12-15.html",
+      "summary": [
+        "미국의 후면전력공급(BSPD) 설계 소프트웨어·제조 기술 수출통제가 12월 15일 관보 게재와 함께 발효됐고, 중국 상무부는 하루 전 입장문에서 “필요한 조치”를 예고했습니다.",
+        "IEDM 2026 15~16일 발표에서 삼성전자의 불소 없는 Mo 워드라인 9세대 QLC 낸드, CEA-Leti·ST의 5µm 피치 다이 투 웨이퍼 하이브리드 본딩, BEOL 3D MIM 커패시터의 AC-TDDB 모델을 새로 확인했습니다.",
+        "SK하이닉스는 이온주입 장비 국산화 검증에 들어갔고 일본 미야기현 후공정 공장 추진 보도(닛케이)도 나왔으며, 라피더스는 600mm 패널 인터포저 시제품을 공개했습니다."
+      ],
+      "items": [
+        "BSPD 수출통제 12/15 발효 — 통제 대상은 “칩”이 아니라 설계 SW(3D007)와 공정 기술(3E005), 중국은 “필요한 조치” 예고",
+        "Achieving TLC-like Endurance and Retention in 9th-Generation 2Tb QLC 3D NAND Flash Memory (논문 11-7)",
+        "Hybrid-Bonding of GaN-on-Si MIS-HEMTs onto 300 mm BiCMOS BEOL with RF PA Device and Switch Demonstrations (논문 30-3)",
+        "From Dielectric Polarization to AC-TDDB Modeling in High-Density 3D MIM Capacitors (논문 27-3)",
+        "System-Level Thermal Management and Capacitor Reliability Enhancement in Heterogeneous 3D Integrated Power Delivery System (논문 27-5)",
+        "SK하이닉스, 미국 업체가 장악한 이온주입 장비 국산화 검증 — 협력사의 중국 의존도가 변수",
+        "라피더스, 600mm 패널 RDL 인터포저에 로직 2개와 HBM 8스택을 올린 시제품 공개",
+        "TSMC, AI 가속기용 3단 메모리 계층 로드맵 — 2029년 대역폭 목표 HBM 34배, 3D D램 115배, 3D S램 830배 (2차 보도 기준)",
+        "SK하이닉스, 일본 미야기현에 후공정 공장 추진 — 닛케이 보도, 회사 확인은 아직"
+      ],
+      "tags": [
+        "BSPDN",
+        "수출통제",
+        "Mo 워드라인",
+        "3D 낸드",
+        "하이브리드 본딩",
+        "TDDB",
+        "MIM 커패시터",
+        "배선 신뢰성",
+        "이온주입",
+        "첨단 패키징",
+        "패널 레벨 패키징",
+        "HBM",
+        "SK하이닉스",
+        "IEDM"
+      ]
+    },
+    {
       "date": "2026-12-14",
       "kind": "일간",
       "title": "반도체 데일리 브리핑 2026-12-14",

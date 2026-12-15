@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>반도체 데일리 브리핑 2026-12-15</title>
+<meta name="claude:search" content="2026년 12월 15일 반도체 업계 소식과 연구 동향을 정리한 일간 브리핑. 핵심 3줄, 배선·박막 관심 분야 소식, IEDM 논문 요약, 분야별 업계 소식을 한 단으로 읽는 뉴스 다이제스트 형식이며 항목마다 원문 링크가 붙어 있다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 한 단 읽기용 칼럼(최대 46rem). 위계: 섹션 제목(강조색 띠) > 항목 제목 > 본문 > 메타·링크 */
+:root{--bg:#f5f6f4;--surface:#fff;--ink:#141c1f;--body-ink:#38454a;--muted:#6b787c;--line:#d7dcda;--accent:#a2501c;--accent-soft:#f3e4d8;
+--body:"IBM Plex Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;--mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#13191b;--surface:#1b2325;--ink:#f1f5f4;--body-ink:#c3cdce;--muted:#8b999b;--line:#313b3d;--accent:#e39a66;--accent-soft:#3a2a1f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#13191b;--surface:#1b2325;--ink:#f1f5f4;--body-ink:#c3cdce;--muted:#8b999b;--line:#313b3d;--accent:#e39a66;--accent-soft:#3a2a1f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+main{max-width:46rem;margin:0 auto;padding:2.25rem 1.25rem 4rem;display:flex;flex-direction:column;gap:2rem}
+header{display:flex;flex-direction:column;gap:.35rem;border-bottom:2px solid var(--ink);padding-bottom:1.1rem}
+.eyebrow{font-family:var(--mono);font-size:.76rem;font-weight:500;letter-spacing:.08em;color:var(--muted);font-variant-numeric:tabular-nums}
+h1{font-size:2rem;font-weight:700;line-height:1.25;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.scope{margin:0;font-size:.88rem;color:var(--muted)}
+.key{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:1.1rem 1.3rem;display:flex;flex-direction:column;gap:.5rem}
+.key h2{margin:0;font-size:1rem;font-weight:700;color:var(--accent)}
+.key ol{margin:0;padding-left:1.3rem;display:flex;flex-direction:column;gap:.45rem;color:var(--ink)}
+.key li::marker{font-family:var(--mono);font-weight:600;color:var(--accent)}
+section{display:flex;flex-direction:column;gap:1rem}
+section>h2{margin:0;font-size:1.25rem;font-weight:700;letter-spacing:-.01em;display:flex;align-items:baseline;gap:.6rem;border-bottom:1px solid var(--line);padding-bottom:.45rem}
+section>h2 .n{font-family:var(--mono);font-size:.78rem;font-weight:600;color:var(--accent)}
+.note{margin:0;font-size:.88rem;color:var(--muted)}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.2rem 1.35rem 1.1rem;display:flex;flex-direction:column;gap:.65rem;break-inside:avoid;page-break-inside:avoid}
+.item h3{margin:0;font-size:1.12rem;font-weight:700;line-height:1.45;text-wrap:balance}
+.item p{margin:0;color:var(--body-ink);font-size:.97rem}
+.meta{font-family:var(--mono);font-size:.76rem;color:var(--muted);letter-spacing:.01em}
+.why{border-top:1px dashed var(--line);padding-top:.6rem}
+.why b{color:var(--accent);font-weight:700;margin-right:.35rem}
+.term{font-size:.88rem!important;color:var(--muted)!important;background:var(--bg);border-radius:6px;padding:.5rem .7rem}
+.term b{color:var(--body-ink);font-weight:500}
+.src{font-size:.84rem!important;color:var(--muted)!important}
+.tagline{display:inline-block;font-size:.72rem;font-weight:700;padding:.05rem .5rem;border-radius:4px;border:1px solid var(--line);color:var(--muted);align-self:flex-start}
+ul.facts{margin:0;padding-left:1.15rem;color:var(--body-ink);font-size:.95rem;display:flex;flex-direction:column;gap:.3rem}
+footer{border-top:1px solid var(--line);padding-top:1rem;font-size:.8rem;color:var(--muted)}
+footer p{margin:0 0 .3rem}
+@media (max-width:420px){h1{font-size:1.6rem}.item{padding:1rem 1rem .95rem}}
+@media print{
+  :root{color-scheme:light;--bg:#fff;--surface:#fff;--ink:#141c1f;--body-ink:#38454a;--muted:#6b787c;--line:#d7dcda;--accent:#a2501c;--accent-soft:#f3e4d8}
+  @page{size:A4 portrait;margin:14mm 13mm}
+  body{font-size:10.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  main{max-width:none;padding:0;gap:1.4rem}
+  .item,.key{break-inside:avoid;page-break-inside:avoid}
+  section>h2{break-after:avoid;page-break-after:avoid}
+  a{word-break:break-all}
+}
+</style>
+</head>
+<body>
+<p style="max-width:46rem;margin:0 auto;padding:1rem 1.25rem 0;font-size:.9rem"><a href="../index.html">← 반도체 브리핑 모음</a></p>
+<main>
+<header>
+  <span class="eyebrow">DAILY BRIEFING · 2026-12-15 (화)</span>
+  <h1>반도체 데일리 브리핑 2026-12-15</h1>
+  <p class="scope">수집 범위: 12월 14일~15일 오전 보도, 그리고 12월 15~16일에 발표되는 IEDM 2026 논문 중 지난 회차에서 다루지 않은 것. 총 9건(업계 소식 5건, 논문·학회 4건).</p>
+</header>
+
+<div class="key">
+  <h2>오늘의 핵심 3줄</h2>
+  <ol>
+    <li>미국의 후면전력공급(BSPD) 설계 소프트웨어·제조 기술 수출통제가 12월 15일 관보 게재와 함께 발효됐고, 중국 상무부는 하루 전 입장문에서 “필요한 조치”를 예고했습니다.</li>
+    <li>IEDM 2026 15~16일 발표에서 삼성전자의 불소 없는 Mo 워드라인 9세대 QLC 낸드, CEA-Leti·ST의 5µm 피치 다이 투 웨이퍼 하이브리드 본딩, BEOL 3D MIM 커패시터의 AC-TDDB 모델을 새로 확인했습니다.</li>
+    <li>SK하이닉스는 미국 업체가 장악한 이온주입 장비의 국산화 검증에 들어갔고, 일본 미야기현 후공정 공장 추진 보도(닛케이)도 나왔습니다. 라피더스는 600mm 패널 인터포저 시제품을 공개했습니다.</li>
+  </ol>
+</div>
+
+<section>
+  <h2><span class="n">01</span>관심 분야</h2>
+
+  <article class="item">
+    <span class="tagline">BSPDN · 수출통제</span>
+    <h3>BSPD 수출통제 12/15 발효 — 통제 대상은 “칩”이 아니라 설계 SW(3D007)와 공정 기술(3E005), 중국은 “필요한 조치” 예고</h3>
+    <p>미 상무부 산업안보국(BIS)이 12월 11일 공개한 규정이 15일 연방관보 게재와 동시에 발효됐습니다. 통제 품목군은 네 가지로, 대형 헬륨 냉각 시스템, 극저온 반도체 설계 소프트웨어, 초안정 공진기, 그리고 후면전력공급(BSPD) 관련 소프트웨어·기술입니다(뉴스1 보도). 중국뿐 아니라 전 세계가 허가 대상입니다.</p>
+    <ul class="facts">
+      <li><b>ECCN 3D007</b>: BSPD 구조를 가진 집적회로를 개발하도록 “특별히 설계된” 전자설계(EDA) 소프트웨어. 다른 항목에 이미 잡혀 있지 않은 것이 대상입니다.</li>
+      <li><b>ECCN 3E005</b>: 그런 칩을 개발·생산하는 데 쓰는 지정 기술. 공정 레시피가 명시적으로 포함되고, 장비 검증(qualification)이나 유지보수용 기술은 빠집니다.</li>
+      <li>완성된 칩 자체는 기존 하드웨어 분류 규정을 그대로 따릅니다. 즉 칩의 분류가 정해졌다고 해서 그 칩을 만드는 설계 도구나 공정 정보의 분류까지 정해지는 것은 아닙니다.</li>
+      <li>수출·재수출·국내 이전 모두 사례별 심사 대상이며, 국가그룹 A:5에 속한 목적지에는 전략물자 허가 예외(STA)가 제한적으로 적용됩니다(이상 SemiWiki 12/14 해설, 연방관보 문서 2026-25447 인용).</li>
+    </ul>
+    <p>중국 상무부 대변인은 14일 입장문에서 미국이 수출통제를 남용한다고 비판하고, 영향을 평가한 뒤 필요한 조치를 취하겠다고 밝혔습니다. 구체적 대응은 내놓지 않았습니다. 발효일인 15일은 미·중 정상 회동이 예정된 날이기도 합니다(헤럴드경제). 백악관 당국자는 수출통제를 중국과 협상할 사안이 아니라고 본다는 보도가 있어, 회동에서 이 규정이 다뤄질지는 확인되지 않았습니다.</p>
+    <p class="term"><b>용어</b> · BSPD(BSPDN)는 전원 배선을 웨이퍼 뒷면으로 옮겨 앞면 배선 혼잡과 전압 강하(IR drop)를 줄이는 구조입니다. ECCN은 미국 수출통제 품목 분류 번호로, 셋째 자리 D는 소프트웨어, E는 기술을 뜻합니다.</p>
+    <p class="why"><b>왜 중요한가</b>공정 레시피가 통제 문구에 직접 들어갔기 때문에, 후면 콘택·웨이퍼 박화·후면 금속 증착 같은 BSPD 단위 공정 정보를 해외 거점이나 협력사와 주고받을 때 허가 여부를 따져야 하는 범위가 넓어집니다.</p>
+    <p class="src">원문: <a href="https://semiwiki.com/semiconductor-manufacturers/intel/377483-what-new-backside-power-delivery-export-controls-mean-for-chip-designers-and-foundries">SemiWiki 해설(12/14)</a> · <a href="https://m.news.nate.com/view/20261215n00135">뉴스1 — 중국 상무부 입장(12/15)</a> · <a href="https://www.heraldk.com/article/2026121313050309230">헤럴드경제 — 미·중 15일 회동</a></p>
+  </article>
+</section>
+
+<section>
+  <h2><span class="n">02</span>연구 동향 — 논문·학회</h2>
+  <p class="note">IEDM 2026(12/12~16, 샌프란시스코) 프로그램 초록에서 확인한 내용입니다. 정식 논문집은 아직 공개 전이라 DOI가 없어 프로그램 문서를 링크합니다. 수치는 모두 초록에 적힌 값입니다.</p>
+
+  <article class="item">
+    <h3>Achieving TLC-like Endurance and Retention in 9th-Generation 2Tb QLC 3D NAND Flash Memory (논문 11-7)</h3>
+    <p class="meta">IEDM 2026 · Session 11 · 12월 15일 12:00 · 삼성전자</p>
+    <p>9세대 2Tb QLC 3D 낸드에서 워드라인 게이트 금속으로 불소가 없는(fluorine-free) 몰리브덴을 쓰고, 그에 맞춰 전하를 가두는 ONO(산화막/질화막/산화막) 층을 다시 설계해 셀 신뢰성을 되찾았다고 보고합니다. 여기에 셀 피치를 구간별로 달리하는 설계와 고종횡비 콘택(HARC) 식각 최적화를 더했습니다. 결론은 QLC의 내구성과 데이터 보존 특성이 대부분의 응용에서 TLC 수준에 가까워질 수 있다는 것입니다. 초록에는 구체적인 수치가 없습니다.</p>
+    <p class="term"><b>용어</b> · 워드라인은 낸드 셀의 게이트 역할을 하는 수평 금속층입니다. TLC는 셀당 3비트, QLC는 4비트를 저장하며, 비트 수가 늘수록 문턱전압 구간이 좁아져 막질 결함에 민감해집니다.</p>
+    <p class="why"><b>왜 중요한가</b>워드라인 금속을 Mo로 바꾸면 금속만 바뀌는 것이 아니라 인접 유전막 스택까지 다시 맞춰야 한다는 점을 양산 세대 제품에서 보여 준 사례입니다.</p>
+    <p class="src">원문: <a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf">IEDM 2026 Technical Program (PDF)</a></p>
+  </article>
+
+  <article class="item">
+    <h3>Hybrid-Bonding of GaN-on-Si MIS-HEMTs onto 300 mm BiCMOS BEOL with RF PA Device and Switch Demonstrations (논문 30-3)</h3>
+    <p class="meta">IEDM 2026 · Session 30 · 12월 16일 09:55 · CEA-Leti, STMicroelectronics</p>
+    <p>200mm GaN-on-Si 웨이퍼에서 만든 MIS-HEMT 다이를 300mm BiCMOS 웨이퍼의 BEOL 위에 다이 투 웨이퍼(D2W) 하이브리드 본딩으로 붙였습니다. 접합 배선 피치는 5µm입니다. 접합 후 전력증폭기 소자는 f<sub>T</sub>/f<sub>max</sub> 83/200GHz, 28GHz·V<sub>DD</sub> 20V에서 출력 밀도 4.69W/mm를 냈고, RF 스위치는 R<sub>on</sub>C<sub>off</sub> 313fs에 20dBm 넘는 전력을 견뎠습니다.</p>
+    <p class="term"><b>용어</b> · HEMT는 GaN 계면의 고이동도 전자층을 채널로 쓰는 고주파·고전력 트랜지스터입니다. f<sub>T</sub>/f<sub>max</sub>는 소자가 증폭할 수 있는 한계 주파수, R<sub>on</sub>C<sub>off</sub>는 스위치의 손실과 차단 성능을 함께 보는 지표로 작을수록 좋습니다.</p>
+    <p class="why"><b>왜 중요한가</b>웨이퍼 크기와 재료가 다른 화합물 반도체를 실리콘 BEOL의 Cu 패드에 직접 붙이는 이종 접합으로, 하이브리드 본딩의 적용처가 메모리·로직 적층 밖으로 넓어지고 있음을 보여 줍니다.</p>
+    <p class="src">원문: <a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf">IEDM 2026 Technical Program (PDF)</a></p>
+  </article>
+
+  <article class="item">
+    <h3>From Dielectric Polarization to AC-TDDB Modeling in High-Density 3D MIM Capacitors (논문 27-3)</h3>
+    <p class="meta">IEDM 2026 · Session 27 · 12월 15일 14:55 · CEA-Leti, STMicroelectronics</p>
+    <p>BEOL에 넣는 고밀도 3D MIM 커패시터가 교류 전압을 받을 때의 절연 파괴 수명(AC-TDDB)을 설명하는 모델입니다. 맞춤 변수 세 개만으로 파괴 시간이 교류 주파수, 듀티 비, 전압에 따라 달라지는 양상을 재현했습니다. 교류와 직류 스트레스에서 유효 가속 계수가 왜 다르게 나오는지를 설명하고, 결함 생성을 전기변형(electrostriction, 전계로 유전체가 미세하게 변형되는 현상)과 연결했습니다.</p>
+    <p class="term"><b>용어</b> · MIM 커패시터는 금속/절연막/금속 구조의 축전기로, 전원 잡음을 흡수하는 디커플링 용도로 배선층에 넣습니다. TDDB는 전계를 오래 받은 절연막이 시간이 지나 파괴되는 현상입니다.</p>
+    <p class="why"><b>왜 중요한가</b>실제 회로의 커패시터는 직류가 아닌 교류 스트레스를 받으므로, 직류 TDDB 시험 결과를 실사용 수명으로 환산하는 근거가 됩니다. 지난 주간 요약에서 묶어 언급한 IEDM MIM 커패시터 발표군 가운데 이 논문의 내용을 따로 확인했습니다.</p>
+    <p class="src">원문: <a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf">IEDM 2026 Technical Program (PDF)</a></p>
+  </article>
+
+  <article class="item">
+    <h3>System-Level Thermal Management and Capacitor Reliability Enhancement in Heterogeneous 3D Integrated Power Delivery System (논문 27-5)</h3>
+    <p class="meta">IEDM 2026 · Session 27 · 12월 15일 16:10 · KAIST, UNIST</p>
+    <p>CMOS 칩, GaN 스위치, 3D 기둥형(pillar) 커패시터를 3차원으로 이종 집적해 칩 뒷면에서 전압을 변환해 공급하는 능동형 후면 전력 공급 구조를 다뤘습니다. 열반사(thermoreflectance) 측정에서 커패시터 온도가 160°C까지 올랐는데, 열 확산층을 넣어 127°C로 낮추고 열저항을 7.50에서 3.60K·mm/W로 줄였습니다. 커패시터 밀도는 138fF/µm², 3.3V·127°C 조건의 예상 수명은 19.6년입니다.</p>
+    <p class="term"><b>용어</b> · 능동형 후면 전력 공급은 뒷면에 배선만 두는 것이 아니라 전압 변환 회로(스위치와 커패시터)까지 올려, 높은 전압으로 들여와 칩 바로 아래에서 낮추는 방식입니다. 전류가 줄어 배선 손실이 작아집니다.</p>
+    <p class="why"><b>왜 중요한가</b>후면에 전력 변환 소자를 올리면 발열이 커패시터 유전막의 수명을 좌우한다는 점을 측정으로 보였고, 열 확산층 하나로 수명 여유를 확보할 수 있음을 수치로 제시했습니다.</p>
+    <p class="src">원문: <a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf">IEDM 2026 Technical Program (PDF)</a></p>
+  </article>
+</section>
+
+<section>
+  <h2><span class="n">03</span>장비·소재</h2>
+  <article class="item">
+    <h3>SK하이닉스, 미국 업체가 장악한 이온주입 장비 국산화 검증 — 협력사의 중국 의존도가 변수</h3>
+    <p>SK하이닉스가 국내 업체 나인벨이 국책과제로 개발한 이온주입 장비를 검증하고 있습니다. 지금은 나인벨이 이온을 주입한 웨이퍼를 보내면 SK하이닉스가 분석해 주는 단계이고, 2027년에 베타 장비를 연구소에 들여 약 1년 검증한 뒤 이르면 2028년 양산 라인 진입을 목표로 합니다. 장비는 스캔 로봇 두 대가 번갈아 주입해 웨이퍼 교체 중에도 공정이 멈추지 않는 구조이며, 나인벨은 시간당 처리량이 기존 미국 장비보다 D램에서 20%, 낸드에서 40% 높을 것으로 추정합니다(회사 추정치). 다만 미국 수출통제 명단에 오른 ACM리서치 측이 나인벨 지분 40%를 갖고 있고 매출의 80% 이상이 ACM에서 나와, 공정 데이터를 공유해야 하는 국산화 단계에서 부담이 될 수 있다는 지적입니다.</p>
+    <p class="term"><b>용어</b> · 이온주입은 붕소·인 같은 불순물 이온을 가속해 실리콘에 박아 넣어 전기적 성질을 조절하는 공정입니다. 시장은 어플라이드 머티어리얼즈와 액셀리스가 주도합니다.</p>
+    <p class="why"><b>왜 중요한가</b>전공정 핵심 장비 가운데 국산 대안이 없던 영역에서 첫 양산 검증 일정이 나왔고, 장비 국산화에 지분 구조와 수출통제가 함께 걸려 있음을 보여 줍니다.</p>
+    <p class="src">원문: <a href="https://www.thelec.kr/news/articleView.html?idxno=66777">디일렉(12/14)</a></p>
+  </article>
+</section>
+
+<section>
+  <h2><span class="n">04</span>첨단 패키징·메모리</h2>
+  <article class="item">
+    <h3>라피더스, 600mm 패널 RDL 인터포저에 로직 2개와 HBM 8스택을 올린 시제품 공개</h3>
+    <p>라피더스가 SEMICON Japan 2026에서 600mm 정사각 유리 캐리어 기반 RDL 인터포저 패널로 만든, 제품 형태에 가까운 칩렛 시제품을 전시했습니다. 패키지 하나는 50×52mm로 로직 칩 2개와 HBM 스택 8개를 싣고, 패널 한 장에서 121개가 나옵니다. 지난해 전시품은 인터포저 패널뿐이었는데 올해는 칩을 실제로 올렸습니다. HBM은 마이크론 제품이라는 보도가 있으나 회사가 확인한 내용은 아닙니다. 홋카이도 지토세의 후공정 파일럿 라인은 올해 4월 본격 가동했습니다.</p>
+    <p class="term"><b>용어</b> · RDL(재배선층) 인터포저는 칩과 기판 사이에서 미세 Cu 배선으로 칩들을 서로 잇는 중간 기판입니다. 원형 300mm 웨이퍼 대신 사각 패널을 쓰면 버리는 면적이 줄어 한 번에 더 많은 대형 패키지를 만들 수 있습니다.</p>
+    <p class="why"><b>왜 중요한가</b>패널 크기가 커질수록 Ti/Cu 시드 스퍼터와 도금의 면내 균일도, 휨 제어가 수율을 좌우하므로 패널용 증착 장비 수요와 직접 이어집니다.</p>
+    <p class="src">원문: <a href="https://www.trendforce.com/news/2026/12/14/news-rapidus-advances-600mm-panel-level-packaging-unveils-prototype-with-eight-hbm-stacks-reportedly-from-micron/">TrendForce(12/14)</a></p>
+  </article>
+
+  <article class="item">
+    <h3>TSMC, AI 가속기용 3단 메모리 계층 로드맵 — 2029년 대역폭 목표 HBM 34배, 3D D램 115배, 3D S램 830배 (2차 보도 기준)</h3>
+    <p>TSMC가 유럽 OIP 행사에서 AI 가속기 메모리를 용량용 HBM, 중간 대역폭용 3D D램, 초저지연 캐시용 3D S램의 세 계층으로 나눈 로드맵을 제시했다고 독일 매체 보도를 인용한 2차 보도가 전했습니다. 2024년 HBM 구성을 공통 기준으로 삼아 2029년 대역폭을 각각 34배, 115배, 830배로 잡았습니다. 830배는 같은 기준에 대한 계층 간 비교값이지 HBM이 830배 빨라진다는 뜻이 아니며, 절대 대역폭 수치는 공개되지 않았습니다. 적층에 쓰는 접합 방식과 피치는 원문 전체를 확인하지 못해 적지 않습니다.</p>
+    <p class="term"><b>용어</b> · S램은 속도가 빠르지만 셀이 커서 캐시에 쓰는 메모리입니다. 로직 칩 위에 메모리 다이를 직접 쌓으면 연결 거리가 짧아져 단위 시간에 주고받는 데이터 양(대역폭)이 커집니다.</p>
+    <p class="why"><b>왜 중요한가</b>대역폭을 수십~수백 배 올리는 수단이 인터포저 옆 배치에서 로직 위 직접 적층으로 옮겨 가는 방향이어서, 미세 피치 접합과 그 앞뒤 박막·CMP 공정의 비중이 커집니다.</p>
+    <p class="src">원문: <a href="https://www.besthub.dev/articles/tsmc-s-3d-memory-roadmap-three-tier-hierarchy-projects-3d-sram-at-830x-hbm-baseline-by-2029-d21d1f4dd82c">BestHub 요약(Elektronikpraxis 인용)</a> — 같은 내용을 Tom's Hardware가 12/14 회원 전용 기사로 다뤘다고 전해집니다.</p>
+  </article>
+</section>
+
+<section>
+  <h2><span class="n">05</span>기업 동향</h2>
+  <article class="item">
+    <h3>SK하이닉스, 일본 미야기현에 후공정 공장 추진 — 닛케이 보도, 회사 확인은 아직</h3>
+    <p>니혼게이자이신문이 15일, SK하이닉스가 미야기현에 조립·검사를 맡는 후공정 공장을 지을 방침이라고 보도했습니다. 투자 규모는 최대 수천억 엔으로 추정되며, 2027년 중 계획 발표를 목표로 하되 착공 시기는 정해지지 않았습니다. 웨이퍼 전공정 공장도 검토했으나 한국 정부가 국내에 두려는 기술이 걸려 있어 후공정을 먼저 택했다는 설명이고, 공장에 앞서 도쿄 인근에 연구개발·인재 양성 거점을 둘 계획입니다. 회사가 공식 확인한 내용이 아니며 한·일 정부와 협의 중이라는 보도 단계입니다.</p>
+    <p class="why"><b>왜 중요한가</b>성사되면 한국 메모리 기업의 첫 일본 생산 거점으로, 소재·장비 업체가 모인 일본에서 패키징 공급망을 가까이 두려는 움직임입니다. 지난주 말레이시아 후공정 거점 결정에 이어 후공정 분산이 이어집니다.</p>
+    <p class="src">원문: <a href="https://www.asiatoday.co.kr/kn/view.php?key=20261215010005752">아시아투데이(닛케이 인용, 12/15)</a></p>
+  </article>
+</section>
+
+<footer>
+  <p>논문 수치는 IEDM 2026 프로그램 초록에서 직접 확인한 값만 적었습니다. arXiv 신규 목록(응용물리, 재료과학)에서는 관심 분야에 해당하는 새 프리프린트를 확인하지 못했습니다.</p>
+  <p>보도 단계이거나 회사가 확인하지 않은 내용은 본문에 그렇게 표시했습니다. 투자 판단을 위한 자료가 아닙니다.</p>
+</footer>
+</main>
+</body>
+</html>
