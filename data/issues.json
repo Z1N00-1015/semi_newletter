@@ -1,6 +1,43 @@
 {
   "issues": [
     {
+      "date": "2026-12-16",
+      "kind": "일간",
+      "title": "반도체 데일리 브리핑 2026-12-16",
+      "url": "reports/daily-2026-12-16.html",
+      "summary": [
+        "미 하원이 12월 15일 국방수권법안 절차 표결을 212 대 216으로 다시 부결해, 반도체 장비의 대중 수출을 조이는 MATCH 법 등 3개 법안의 연내 처리가 불투명해졌습니다.",
+        "IEDM 2026 마지막 날(12/16) 발표에서 BSPDN 칩의 Cu–다이아몬드 열 비아, TSMC의 스퍼터 증착 p형 SnO BEOL 트랜지스터, 450°C 미만 Si:P 에피 콘택, 후면 전력망용 수직 전력 트랜지스터를 새로 확인했습니다.",
+        "인텔이 도레이엔지니어링과 맞춤형 본딩 장비를 개발 중이라는 보도(닛케이)가 나왔고, 엔비디아는 중국용 저사양 AI 칩 4종의 출하를 멈춘 것으로 전해졌습니다(로이터)."
+      ],
+      "items": [
+        "미 하원, NDAA 절차 표결 두 번째 부결 — 증착·식각 장비 규제를 담은 MATCH 법은 내년으로 밀릴 가능성",
+        "Advanced Thermal Management for Next-Generation Logic, Memory, and Packaging Integration: Multi-Scale Modeling, Materials, and Cooling Technologies (논문 39-6)",
+        "BEOL Compatible P-type SnO Transistors with Field-Effect Mobility > 5 cm²/V·s and Ion/Ioff > 10⁵ (논문 37-7)",
+        "Junction Anneal-Free n-type GAA Nanosheet FETs Featuring Very-Low Temperature (<450°C) Si:P S/D (논문 33-6)",
+        "Vertical Channel-All-Around Power Transistor Enabling Enhanced Power Density and Thermal Characteristics for On-Chip Power Delivery (논문 33-5)",
+        "인텔, 도레이엔지니어링과 맞춤형 본딩 장비 개발 — 패키징 병목 해소 목적",
+        "엔비디아, 중국용 저사양 AI 칩 4종 출하 중단 통보",
+        "SEMI “제품 주기 9개월까지 단축 … 소재 업체가 사양 정의 단계부터 참여”"
+      ],
+      "tags": [
+        "수출통제",
+        "MATCH 법",
+        "증착 장비",
+        "BSPDN",
+        "열 관리",
+        "스퍼터링",
+        "산화물 TFT",
+        "IVR",
+        "에피택시",
+        "콘택 저항",
+        "첨단 패키징",
+        "인텔",
+        "엔비디아",
+        "IEDM"
+      ]
+    },
+    {
       "date": "2026-12-15",
       "kind": "일간",
       "title": "반도체 데일리 브리핑 2026-12-15",
