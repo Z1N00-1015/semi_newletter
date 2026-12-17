@@ -1,6 +1,45 @@
 {
   "issues": [
     {
+      "date": "2026-12-17",
+      "kind": "일간",
+      "title": "반도체 데일리 브리핑 2026-12-17",
+      "url": "reports/daily-2026-12-17.html",
+      "summary": [
+        "마이크론이 D램을 2장씩만 웨이퍼 대 웨이퍼 하이브리드 본딩으로 붙이고 그 묶음을 TC 본딩으로 쌓는 ‘2-2-2-2’ 구조의 HBM 8단 샘플을 내부 테스트 중인 것으로 보도됐습니다(지디넷코리아).",
+        "UT 오스틴·도쿄일렉트론의 25°C 플라즈마 성장 low-k 비정질 질화붕소 막(Nature Communications)과, imec의 영역 선택 증착·에어갭 3D 낸드, TSMC의 BEOL 호환 NiBi 콘택(IEDM 2026)을 새로 확인했습니다.",
+        "삼성전자가 텍사스 투자를 960억 달러 늘려 총 1,330억 달러로 키우고 TSMC는 텍사스에 226억 달러 캠퍼스를 짓기로 했으며, 중국은 미·중 정상이 반도체 분야 협력에 합의했다고 발표했습니다(백악관 발표는 아직 없음)."
+      ],
+      "items": [
+        "마이크론, D램 2장씩만 하이브리드 본딩하는 ‘2-2-2-2’ HBM 8단 샘플 테스트 — 삼성·SK는 전 층 적용 고수",
+        "Room-temperature plasma-enhanced growth of low-κ amorphous boron nitride thin films integrated on silicon",
+        "Self-aligned Charge-Trap-Layer Confinement by Area-Selective-Deposition and Airgap co-Integration for Improved Retention and Cell Interference in 30 nm Z-pitch 3D-NAND (논문 11-5)",
+        "BEOL-Compatible Nickel-Bismuth Alloy Contacts for High-Performance MoS2 n-FETs (논문 6-8)",
+        "IEDM 2026 메모리 발표 정리 — 삼성전자 16층 3D D램, SK하이닉스 커패시터 없는 4F² D램",
+        "삼성전자 “AI 추론용 KV 캐시 수요 매년 2.5배 … 2030년엔 D램·낸드 생산량 웃돌 수도”, GPU 위에 쌓는 zHBM 개발",
+        "메모리 현물가 조정 지속 — DDR5 5.28% 하락, 낸드 웨이퍼는 낙폭 둔화 전망",
+        "삼성전자, 텍사스 투자 960억 달러 추가해 총 1,330억 달러 — TSMC도 텍사스 브래저스 카운티에 226억 달러 캠퍼스",
+        "애플–마이크론, 85억 달러 규모 미국산 메모리 계약 — 2028년부터 버지니아에서 1α 공정 LPDDR5X 생산",
+        "중국 “미·중 정상, 반도체 분야 협력 합의 … 미국이 더 많은 칩 수출 의향” — 백악관 발표는 아직 없음"
+      ],
+      "tags": [
+        "하이브리드 본딩",
+        "TC 본딩",
+        "HBM",
+        "low-k",
+        "영역 선택 증착",
+        "에어갭",
+        "3D 낸드",
+        "콘택 저항",
+        "3D D램",
+        "메모리 가격",
+        "미국 투자",
+        "삼성전자",
+        "수출통제",
+        "IEDM"
+      ]
+    },
+    {
       "date": "2026-12-16",
       "kind": "일간",
       "title": "반도체 데일리 브리핑 2026-12-16",
