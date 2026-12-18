@@ -1,6 +1,44 @@
 {
   "issues": [
     {
+      "date": "2026-12-18",
+      "kind": "일간",
+      "title": "반도체 데일리 브리핑 2026-12-18",
+      "url": "reports/daily-2026-12-18.html",
+      "summary": [
+        "마이크론이 분기 매출 636억 1,000만 달러와 2027년 HBM 완판을 발표했고, 400단 이상 G11 낸드에 웨이퍼 대 웨이퍼 본딩을 적용해 2027년 하반기에 램프한다고 밝혔습니다.",
+        "전자 평균자유행로가 약 5 nm인 체심입방 Co–Mo 합금 에피 박막(ACS Applied Materials & Interfaces)과, 접합 뒤 열처리로 계면 열전도도 200.7 MW/m²·K를 얻은 Si/다이아몬드 접합(arXiv 프리프린트)을 새로 확인했습니다.",
+        "러트닉 미 상무장관이 수출통제 칩에 위치 확인 소프트웨어를 의무화하는 규칙을 수 주 안에 내겠다고 말했고, SK하이닉스는 TSMC·ASML 주도의 대형 EUV 마스크 컨소시엄에 합류했습니다."
+      ],
+      "items": [
+        "IEEE 스펙트럼 “칩 뒷면은 전력 공급 이상을 맡게 된다” — IEDM 2026 후면 배선 발표 정리, TSMC “A16 곧 양산”",
+        "마이크론, 400단 이상 G11 낸드에 웨이퍼 대 웨이퍼 본딩 적용 — 2027년 하반기 램프, HBM5는 1δ D램 기반",
+        "First Demonstration of Body-Centered Cubic Co–Mo Alloy Thin Films for Advanced Interconnect Applications",
+        "Subnanometer interlayer bridges phonons and enhances interfacial thermal conductance across bonded Si/diamond",
+        "Promising Superlattice-Engineered Hf1-xZrxO2 with Record-High Pyroelectric Energy Harvesting and Electrocaloric Cooling for On-Chip Thermal Management (논문 21-8)",
+        "Texture Control for Uniform Ferroelectric Switching at the Nanoscale",
+        "마이크론 2027 회계연도 1분기: 매출 636억 1,000만 달러, 2027년 HBM 완판 — 상반기 설비투자는 종전 예상보다 적은 약 240억 달러",
+        "SK하이닉스, TSMC·ASML 주도 대형 EUV 마스크 컨소시엄 합류 — 6×6인치에서 6×12인치로, 2033년 양산 적용 목표",
+        "러트닉 미 상무장관 상원 청문회 — “수출통제 칩에 위치 확인 소프트웨어 의무화 규칙 수 주 안에”, 한국 메모리의 중국 공장 장비 허가는 12월 31일 만료"
+      ],
+      "tags": [
+        "BSPDN",
+        "후면 신호 배선",
+        "하이브리드 본딩",
+        "3D 낸드",
+        "HBM",
+        "Co-Mo 합금",
+        "배선 저항",
+        "열 관리",
+        "강유전체 HZO",
+        "High-NA EUV",
+        "마이크론",
+        "SK하이닉스",
+        "수출통제",
+        "IEDM"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "kind": "일간",
       "title": "반도체 데일리 브리핑 2026-12-17",
