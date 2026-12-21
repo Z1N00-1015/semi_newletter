@@ -1,6 +1,45 @@
 {
   "issues": [
     {
+      "date": "2026-12-21",
+      "kind": "일간",
+      "title": "반도체 데일리 브리핑 2026-12-21",
+      "url": "reports/daily-2026-12-21.html",
+      "summary": [
+        "미 상원이 12월 20일 MATCH 법 등을 묶은 「수출통제 현대화법」(S.6088)을 만장일치로 통과시켰고, 하원은 12월 21일 표결할 예정입니다.",
+        "Cu/Cu 직접 접합 계면의 결정립 성장을 삼중점 이동으로 설명한 모델(arXiv 프리프린트)과, ALD로 2D 반도체 측면에 콘택을 만든 연구(Nature Electronics)를 새로 확인했습니다.",
+        "미 상무부가 12월 18일 AI 칩 우회 수출 혐의로 47곳을 엔티티 리스트에 올렸고, 카운터포인트는 삼성전자가 올해 D램 연간 매출 1위를 되찾을 것으로 전망했습니다."
+      ],
+      "items": [
+        "미 상원, MATCH 법 포함 「수출통제 현대화법」(S.6088) 만장일치 통과 — 하원 12월 21일 표결",
+        "세미위키 해설 “하이브리드 본딩: 배선 밀도 너머” — 피치가 줄수록 정렬 오차가 차지하는 비중이 급격히 커진다",
+        "Triple junction dynamics and cross-interface grain growth in Cu/Cu direct bonding",
+        "Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition",
+        "NbCl5-Mediated Native Oxide Etching and In Situ ALD Capping of Niobium Thin Films for Superconducting Quantum Devices",
+        "카운터포인트 “삼성전자, 2026년 D램 연간 매출 1위 탈환” — 점유율 38% 대 SK하이닉스 28%",
+        "삼성전기, 엔비디아 차세대 GPU ‘루빈’용 FC-BGA 샘플 투입 — 양산은 2027년 하반기",
+        "화웨이, 2027년 AI 칩 200만 개 출하 목표 — HBM 부족과 SMIC 수율이 제약",
+        "삼성전자·SK하이닉스, 올해 반도체 설비투자 합계 120조 원대 전망",
+        "미 상무부, AI 칩 우회 수출 혐의로 47곳 엔티티 리스트 추가 — 대만 12건, 싱가포르 13건"
+      ],
+      "tags": [
+        "수출통제",
+        "MATCH 법",
+        "증착 장비",
+        "하이브리드 본딩",
+        "Cu-Cu 접합",
+        "ALD",
+        "콘택 저항",
+        "2D 반도체",
+        "D램",
+        "HBM",
+        "첨단 패키징",
+        "FC-BGA",
+        "화웨이",
+        "장비 투자"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "kind": "주간",
       "title": "반도체 주간 요약 2026-12-18",
