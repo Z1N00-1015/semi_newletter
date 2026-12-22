@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>반도체 데일리 브리핑 2026-12-22</title>
+<meta name="claude:search" content="2026년 12월 22일자 반도체 업계 소식과 연구 동향을 정리한 일간 브리핑. 핵심 3줄, 배선·증착 관심 분야 소식, 논문·학회 연구 동향, 분야별 업계 소식을 한 단 칼럼의 카드로 읽고 항목마다 원문 링크로 이동한다. 뉴스 다이제스트, 데일리 리포트 형식.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 한 단 읽기용 칼럼(최대 46rem). 위계: 섹션 제목 > 항목 제목 > 본문 > 출처·보조 설명 */
+:root{--bg:#f5f6f4;--surface:#fff;--ink:#141c1f;--body-ink:#38454a;--muted:#6b787c;--line:#d7dcda;--accent:#a2501c;--accent-soft:#f3e4d8;
+--body:"IBM Plex Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;--mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#13191b;--surface:#1b2325;--ink:#f1f5f4;--body-ink:#c3cdce;--muted:#8b999b;--line:#313b3d;--accent:#e39a66;--accent-soft:#3a2a1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+main{max-width:46rem;margin:0 auto;padding:2.25rem 1.25rem 4rem;display:flex;flex-direction:column;gap:2rem}
+header{display:flex;flex-direction:column;gap:.35rem;border-bottom:2px solid var(--ink);padding-bottom:1.1rem}
+.eyebrow{font-family:var(--mono);font-size:.74rem;font-weight:500;letter-spacing:.08em;color:var(--muted)}
+h1{font-size:2rem;font-weight:700;line-height:1.25;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.sub{margin:0;font-size:.9rem;color:var(--muted)}
+.key{background:var(--accent-soft);border-radius:8px;padding:1.2rem 1.4rem}
+.key h2{margin:0 0 .6rem;font-size:1.05rem;font-weight:700;color:var(--accent)}
+.key ol{margin:0;padding-left:1.3rem;display:flex;flex-direction:column;gap:.5rem;color:var(--ink)}
+.key li::marker{font-family:var(--mono);font-weight:600;color:var(--accent)}
+section.block{display:flex;flex-direction:column;gap:1rem}
+section.block>h2{margin:0;font-size:1.4rem;font-weight:700;letter-spacing:-.01em;border-left:4px solid var(--accent);padding-left:.7rem;line-height:1.3}
+section.block>h3{margin:.4rem 0 0;font-family:var(--mono);font-size:.8rem;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+.note{margin:0;font-size:.9rem;color:var(--muted)}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.2rem 1.4rem 1.1rem;display:flex;flex-direction:column;gap:.65rem}
+.item h4{margin:0;font-size:1.13rem;font-weight:700;line-height:1.45;text-wrap:balance}
+.item p{margin:0;color:var(--body-ink)}
+.item ul{margin:0;padding-left:1.2rem;color:var(--body-ink);display:flex;flex-direction:column;gap:.3rem}
+.pub{font-family:var(--mono);font-size:.78rem;font-weight:500;color:var(--accent);letter-spacing:.01em}
+.flag{display:inline-block;font-size:.72rem;font-weight:700;padding:.02rem .45rem;border-radius:4px;border:1px solid var(--accent);color:var(--accent);margin-left:.35rem;vertical-align:.08em;white-space:nowrap}
+.why{border-top:1px solid var(--line);padding-top:.6rem}
+.why b{color:var(--accent)}
+.term{font-size:.9rem;color:var(--muted);border-left:2px solid var(--line);padding-left:.7rem}
+.src{font-size:.85rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-top:1rem;font-size:.8rem;color:var(--muted)}
+footer p{margin:0 0 .4rem}
+@media (max-width:420px){h1{font-size:1.6rem}.item{padding:1rem 1.05rem}}
+@media print{
+  :root{color-scheme:light;--bg:#fff;--surface:#fff;--ink:#141c1f;--body-ink:#38454a;--muted:#6b787c;--line:#d7dcda;--accent:#a2501c;--accent-soft:#f3e4d8}
+  @page{size:A4 portrait;margin:14mm 13mm}
+  body{font-size:10.5pt;line-height:1.6;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  main{max-width:none;padding:0;gap:1.3rem}
+  .item,.key,header,footer{break-inside:avoid}
+  section.block>h2,section.block>h3{break-after:avoid}
+  a{color:var(--accent)}
+}
+</style>
+</head>
+<body>
+<p style="max-width:46rem;margin:0 auto;padding:1rem 1.25rem 0;font-size:.9rem"><a href="../index.html">← 반도체 브리핑 모음</a></p>
+<main>
+
+<header>
+  <span class="eyebrow">DAILY BRIEFING · SEMICONDUCTOR</span>
+  <h1>반도체 데일리 브리핑 2026-12-22</h1>
+  <p class="sub">2026년 12월 22일(화) · 최근 24시간 업계 소식 8건 가운데 논문·학회 3건 · 논문은 최근 7일 범위</p>
+</header>
+
+<section class="key" aria-label="오늘의 핵심 3줄">
+  <h2>오늘의 핵심 3줄</h2>
+  <ol>
+    <li>미 하원이 12월 21일 「수출통제 현대화법」(S.6088)을 331 대 0으로 통과시켜 대통령 서명만 남았습니다. 법안 속 MATCH 법은 TSV 증착·식각 장비와 하이브리드·TC 본더를 통제 품목으로 명시하고, 코발트 증착 장비를 검토 대상에 올렸습니다.</li>
+    <li>연구 쪽에서는 스퍼터 AlN 막의 텍스처를 다룬 논문 2편(arXiv 프리프린트, Applied Nano)과 삼성전자의 4nm 광 엔진 IEDM 발표를 새로 확인했습니다. 배선 금속을 직접 다룬 새 논문은 이번 회차에 찾지 못했습니다.</li>
+    <li>카운터포인트는 2027년 HBM 출하량 점유율을 삼성전자 40%, SK하이닉스 37%로 전망했고, 삼성전자·SK하이닉스는 12월에만 국내 장비 업체에 3,623억 원어치를 발주했습니다.</li>
+  </ol>
+</section>
+
+<section class="block">
+  <h2>관심 분야</h2>
+
+  <article class="item">
+    <h4>미 하원, 「수출통제 현대화법」(S.6088) 331 대 0 통과 — MATCH 법이 TSV 증착·식각 장비와 본더를 명시, 코발트 증착 장비는 검토 대상</h4>
+    <p>미 하원이 12월 21일(현지시간) 수출통제 현대화법을 찬성 331, 반대 0으로 가결했습니다. 전날 상원이 만장일치 동의로 처리한 법안을 수정 없이 통과시킨 것이어서, 이제 대통령 서명만 남았습니다. 백악관은 서명 여부를 밝히지 않았습니다. 이번 의회(119대)는 2027년 1월 3일 정오에 끝나며, 그때까지 법률로 확정되지 않으면 법안은 폐기됩니다(vlsi.kr의 법안 해설 기준).</p>
+    <p>장비와 관련된 부분은 법안 3조에 들어간 MATCH 법입니다. 법안 원문과 해설 기사에서 확인한 내용은 다음과 같습니다.</p>
+    <ul>
+      <li><b>명시된 통제 품목:</b> 모든 액침 DUV 노광 장비, 통제 번호 ECCN 3B001·3B002에 해당하는 전공정 장비와 부품, 첨단 TSV(실리콘 관통 전극) 증착·식각 장비, 첨단 하이브리드 본딩·열압착(TC) 본딩 장비.</li>
+      <li><b>추가 검토 대상:</b> 극저온 식각 장비, 코발트 증착 장비, 정전척(ESC), 일부 고주파(RF) 전원 장치와 전용 부품. 상무부가 검토한 뒤 목록에 넣을지 정합니다.</li>
+      <li><b>유지보수:</b> 이미 중국에 설치된 장비의 수리, 소프트웨어 업데이트, 원격 기술 지원, 엔지니어 교육, 공정 조건 조정도 허가 대상에 포함됩니다(디일렉).</li>
+      <li><b>일정:</b> 제정 후 90일 안에 핵심 장비 목록을 작성하고, 150일 안에 동맹국의 통제 수준이 미국과 같은지 확인합니다. 150일 시한은 최대 90일까지 한 번 연장할 수 있습니다. 동맹국이 같은 수준으로 통제하지 않으면 그 나라에서 만든 장비에도 미국 규정을 직접 적용합니다.</li>
+      <li><b>예외:</b> 법 제정 시점에 이미 있던 공장 가운데, 우려국 밖에 본사와 최종 모회사를 둔 기업이 계속 운영하는 곳은 새 국가 단위 통제에서 빠집니다.</li>
+    </ul>
+    <p>반응도 나왔습니다. 네덜란드 총리는 12월 14~15일 G20 정상회의에서 미국 대통령에게 반대 입장을 전했고(디일렉), 중국 외교부는 12월 21일 법안을 비판했습니다(vlsi.kr이 인용한 통신 보도).</p>
+    <p class="term">용어: TSV는 칩을 수직으로 관통하는 구리 기둥 배선입니다. 구멍을 식각한 뒤 절연막·배리어·시드층을 증착하고 구리를 도금해 채웁니다. HBM은 D램 여러 장을 TSV로 이어 쌓은 메모리입니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 지금까지 미국의 장비 통제는 노광과 일부 전공정 장비가 중심이었습니다. 이번 법안은 TSV용 증착 장비와 본더를 법률 문구에 직접 적었고, 배선의 라이너·캡·콘택에 쓰이는 코발트 증착 장비까지 검토 대상에 넣어 증착·본딩 장비 업체의 중국 사업이 법률 수준에서 묶이게 됩니다.</p>
+    <p class="src">출처: <a href="https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252">ABC News (12/21)</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=67119">디일렉 (12/21)</a> · <a href="https://www.vlsi.kr/en/house-chip-export-controls-s6088-passed-7-facts-en/">vlsi.kr 법안 해설 (12/22)</a> · <a href="https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm">법안 원문 (govinfo)</a></p>
+  </article>
+
+  <article class="item">
+    <h4>한국 장비 업계 영향 — TC 본더·증착 장비 업체의 중국 신규 판매와 사후 관리가 제약받을 전망, 삼성·SK 기존 중국 공장은 예외</h4>
+    <p>국내 보도는 법안이 시행되면 한국 장비 업체가 중국에 새 장비를 파는 일뿐 아니라, 이미 납품한 장비를 유지보수하는 일까지 영향을 받을 수 있다고 봤습니다. 디일렉은 HBM용 TC 본더를 만드는 한미반도체와 한화세미텍을, 한국경제는 한미반도체와 증착 장비 업체 주성엔지니어링을 영향권에 있는 업체로 꼽았습니다. 업체별 중국 매출 비중은 확인한 기사에 나오지 않았습니다.</p>
+    <p>삼성전자의 시안(낸드)·쑤저우(후공정) 공장과 SK하이닉스의 우시(D램)·다롄(낸드)·충칭(후공정) 공장은 기존 시설 예외에 해당합니다. 다만 법 제정 뒤 새로 짓는 공장에는 예외가 적용되지 않고, 두 회사에 이미 적용되는 통제도 그대로입니다. 두 회사는 검증된 최종 사용자(VEU) 지정이 철회된 뒤 미 상무부의 연 단위 승인으로 장비를 들여오고 있는데, 올해분 허가는 12월 말에 만료됩니다(디일렉).</p>
+    <p class="why"><b>왜 중요한가</b> — 미국이 동맹국 장비까지 직접 통제하게 되면 한국 증착·본딩 장비 업체의 중국 매출은 줄 수 있고, 반대로 중국 메모리 업체의 HBM 증설이 늦어지면 국내 메모리 투자에 기대는 장비 수요는 유지될 수 있어 업체마다 영향이 갈립니다.</p>
+    <p class="src">출처: <a href="https://www.thelec.kr/news/articleView.html?idxno=67119">디일렉 (12/21)</a> · <a href="https://www.hankyung.com/article/202612212545i">한국경제 (12/21, 일부 유료)</a> · <a href="https://news.mtn.co.kr/article/2026122207304384009">머니투데이방송 (12/22)</a></p>
+  </article>
+
+  <article class="item">
+    <h4>“하이브리드 본딩, HBM보다 HBF에 먼저 들어갈 수 있다” — 디지타임스 관측 <span class="flag">관측 보도</span></h4>
+    <p>디지타임스는 12월 22일, 메모리 업체들이 HBM의 적층 수와 방열 한계를 넘으려고 하이브리드 본딩을 개발하고 있지만 수율과 생산성 문제로 HBM 양산 적용이 계속 늦어지고 있다고 전했습니다. 그러면서 고층 3D 낸드를 쌓아 만드는 고대역폭 플래시(HBF)에 하이브리드 본딩이 먼저 적용될 수 있다는 관측을 소개했습니다. 기사 본문은 유료 구독 영역이라 도입부만 확인했으며, 근거와 시점은 확인하지 못했습니다.</p>
+    <p class="term">용어: 하이브리드 본딩은 솔더 범프 없이 구리 패드끼리, 절연막끼리 직접 붙이는 접합입니다. HBF는 HBM처럼 낸드 칩을 TSV로 쌓아 대역폭을 높이려는 AI용 플래시 메모리입니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 3D 낸드는 셀 웨이퍼와 주변 회로 웨이퍼를 붙이는 웨이퍼 대 웨이퍼 본딩을 이미 양산에 쓰고 있어, 다이를 잘라 붙일 때 생기는 파티클 문제가 큰 HBM보다 진입 장벽이 낮을 수 있다는 점에서 본딩용 구리 패드·절연막 공정의 첫 대량 수요처가 어디가 될지를 가늠하게 합니다.</p>
+    <p class="src">출처: <a href="https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778910_Q62L8SWH0ITMAH11XPBG3">DIGITIMES (12/22, 유료)</a></p>
+  </article>
+</section>
+
+<section class="block">
+  <h2>연구 동향 — 논문·학회</h2>
+  <p class="note">이번 회차에는 Cu·Ru·Mo 같은 배선 금속이나 배선 신뢰성을 직접 다룬 새 논문을 찾지 못했습니다. arXiv 목록에서 제목만 본 2편(ALD 공정 디지털 트윈 2612.29634, 전해 도금으로 나노 비아를 채운 자기터널접합 2612.28240)은 초록 페이지를 열지 못해 싣지 않았습니다.</p>
+
+  <article class="item">
+    <h4>Influence of AlN Buffer Layer Texture on NbN and NbTiN Thin Films <span class="flag">프리프린트 · 동료평가 전</span></h4>
+    <p class="pub">arXiv:2612.29588 · 2026-12-17 제출 · Horne, Holmes, Santavicca</p>
+    <p>산화막이 있는 실리콘 위에 반응성 DC 마그네트론 스퍼터링으로 AlN을 올리면서, 질소 대 아르곤 유량비와 기판 온도를 바꿔 주된 텍스처를 (100), (002), (101)로 조절했습니다. 그 위에 기판 가열 없이 NbN과 NbTiN을 10 nm와 120 nm 두께로 증착해 초전도 임계온도를 비교했습니다. 10 nm 막에서는 AlN 버퍼가 임계온도를 NbN에서 약 2.1 K, NbTiN에서 약 1.4 K 올렸고, 120 nm 막에서는 효과가 훨씬 작았습니다. 격자 정합 정도가 크게 다른 (002)와 (101) 텍스처가 비슷한 개선을 보였기 때문에, 저자들은 저온 증착에서 버퍼의 주된 역할이 격자 정합이 아니라 비정질 SiO₂와의 계면 반응을 막는 장벽이라고 결론지었습니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 수 nm에서 10 nm급 질화물 박막의 물성이 하부막의 결정 방향보다 계면 반응 차단에 좌우된다는 결과로, 얇은 금속·질화물 막의 하부층(배리어·시드)을 고를 때 무엇을 먼저 봐야 하는지에 대한 참고가 됩니다.</p>
+    <p class="src">원문: <a href="https://arxiv.org/abs/2612.29588">arXiv:2612.29588</a></p>
+  </article>
+
+  <article class="item">
+    <h4>Growth of AlN Thin Films Under Combined Ar/N₂ Flow Conditions by RF Magnetron Sputtering</h4>
+    <p class="pub">Applied Nano 7(4), 46 · 2026-12-18 게재 · 브라질 항공기술연구소(ITA) 외</p>
+    <p>반응성 RF 마그네트론 스퍼터링(600 W, 120분)으로 Si(100)와 붕규산 유리에 AlN을 증착하면서 Ar:N₂ 비를 5:1에서 1:2까지 바꿨습니다. 실리콘 위 막 두께는 1.943~2.042 µm, 증착 속도는 16.20~17.01 nm/min으로 조건에 따른 차이가 작았습니다. 그런데 XRD에서 (0002) 우선 배향은 5:1~2:1 조건에서만 나타났고 1:1과 1:2에서는 피크가 사라졌습니다. 총유량 9 sccm에서 2:1을 1:2로 바꾸면 증착 속도는 2.8%만 줄었지만 겉보기 산소 함량은 10.1 at.%에서 15.0 at.%로 늘었습니다. 저자들은 조건마다 한 번씩만 증착했기 때문에 산소와 배향의 관계는 인과가 아닌 상관으로 봐야 한다고 밝혔습니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 증착 속도가 거의 같아도 가스 비에 따라 결정 배향이 통째로 달라질 수 있다는 점을 보여 주어, 반응성 스퍼터링에서 두께·속도만으로 공정 창을 잡으면 안 된다는 것을 다시 확인해 줍니다.</p>
+    <p class="src">원문: <a href="https://doi.org/10.3390/applnano7040046">DOI 10.3390/applnano7040046</a></p>
+  </article>
+
+  <article class="item">
+    <h4>삼성전자·SAIT의 4nm FinFET–300mm 실리콘 포토닉스 광 엔진 (IEDM 2026 논문 8-4)</h4>
+    <p class="pub">IEEE IEDM 2026 · 세션 8, 논문 8-4 · 2026-12-14 발표 · 논문 원제는 확인하지 못해 내용으로 적었습니다</p>
+    <p>삼성전자와 삼성종합기술원(SAIT)이 4nm FinFET 공정의 전자 칩과 300mm 실리콘 포토닉스 공정의 광 칩을 열압착(TC) 본딩으로 붙인 광 엔진을 발표했습니다. 200 GHz 간격의 파장 8개를 쓰며, 7개는 파장당 32 Gbps로 데이터를 실어 합계 224 Gbps가 되도록 설계했고 나머지 1개는 16 GHz 클록을 보냅니다. 실제로 측정한 것은 32 Gbps 송수신 링크 1개와 8개 채널 각각의 광 아이 다이어그램이며, 7개 채널을 동시에 돌린 224 Gbps 시험 결과는 초록에 없습니다. 비트당 3.85 pJ이라는 에너지도 외부 레이저 전력을 추정해 넣은 계산값입니다. 이 정리는 IEDM 프로그램을 인용한 2차 해설을 따랐습니다.</p>
+    <p class="term">용어: 광 엔진은 전기 신호를 빛으로, 빛을 전기 신호로 바꾸는 부품입니다. 이것을 칩 패키지 안에 넣는 방식을 CPO(공동 패키징 광학)라고 합니다. 클록은 데이터의 0과 1을 읽는 시점을 알려 주는 기준 신호로, 따로 보내면 수신 쪽에서 채널마다 타이밍을 복원하는 회로를 줄일 수 있습니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 칩 사이 구리 배선의 손실을 빛으로 대신하려는 흐름에서 로직·광 칩·패키징을 한 회사 안에서 묶은 첫 실물이고, 한국 언론이 전한 로드맵대로라면 2027년 TC 본딩 제품에 이어 2028년에는 구리 하이브리드 본딩으로 넘어갈 예정이어서 본딩 공정의 새 수요처가 됩니다.</p>
+    <p class="src">출처: <a href="https://www.vlsi.kr/en/samsung-cpo-iedm-224gbps-en/">vlsi.kr 해설 (IEDM 프로그램 인용)</a> · <a href="https://www.inelectronics.co.uk/samsung-develops-224gbps-optical-engine/">inelectronics (12/15)</a></p>
+  </article>
+</section>
+
+<section class="block">
+  <h2>분야별 업계 소식</h2>
+
+  <h3>메모리</h3>
+  <article class="item">
+    <h4>카운터포인트 “2027년 HBM 출하량, 삼성전자 40% 대 SK하이닉스 37%” — 1위 교체 전망 <span class="flag">전망</span></h4>
+    <p>카운터포인트리서치는 HBM 출하량 점유율이 올해 SK하이닉스 46%, 삼성전자 31%, 마이크론 22%에서 내년 삼성전자 40%, SK하이닉스 37%, 마이크론 23%로 바뀔 것으로 내다봤습니다. 올해 3분기 매출 기준으로는 SK하이닉스 44%, 삼성전자 35%, 마이크론 21%였습니다. 카운터포인트는 3분기부터 세 회사 모두 HBM4 매출이 본격화했다고 보고, 세대 교체를 순위 변화의 배경으로 꼽았습니다. 같은 기사에 따르면 UBS는 내년 출하량 점유율을 삼성전자 41%, SK하이닉스 39%로 봤고, 삼성전자는 HBM4E를 내년 상반기에 양산할 계획입니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 시장조사 업체의 전망치일 뿐이지만, HBM 물량의 무게 중심이 옮겨 가면 TSV·본딩·검사 장비의 발주처 비중도 따라 바뀝니다.</p>
+    <p class="src">출처: <a href="https://www.fnnews.com/news/202612220620327295">파이낸셜뉴스 (12/22)</a></p>
+  </article>
+
+  <h3>장비·투자</h3>
+  <article class="item">
+    <h4>삼성전자·SK하이닉스, 12월에만 국내 장비 업체에 3,623억 원 발주 — 용인 1기 팹은 2027년 2월 장비 반입</h4>
+    <p>금융감독원 전자공시를 집계한 뉴스1 보도에 따르면, 두 회사가 12월 들어 체결한 장비 공급 계약은 14건, 3,623억 원입니다. 삼성전자가 1,909억 원, SK하이닉스가 1,714억 원입니다. 삼성전자 쪽은 에스티아이·씨앤지하이테크의 제조 장비(합계 1,390억 원)와 테크윙의 HBM 검사 장비(86억 원)가, SK하이닉스 쪽은 유니테스트·디지털프론티어의 HBM4 웨이퍼 검사 장비 등(합계 848억 원)과 디아이티·멜콘·아이에스티이의 용인 클러스터용 장비(합계 602억 원)가 포함됐습니다. SK하이닉스 용인 1기 팹은 2027년 2월 클린룸을 열고 장비를 들이기 시작하며, 첫 반입 물량은 웨이퍼 월 3만 장 규모로 전해졌습니다. 기사가 인용한 전망으로는 두 회사의 D램 생산능력이 올해 말 월 133만 장에서 내년 말 151만 5천 장으로 늘어납니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 공시된 계약은 검사·유틸리티 장비 위주이지만, 평택·청주·용인 신규 팹의 반입 일정이 구체화되면서 증착 같은 전공정 장비 발주가 뒤따를 시점을 가늠할 수 있습니다.</p>
+    <p class="src">출처: <a href="https://m.news.nate.com/view/20261222n03044">뉴스1 (12/22)</a></p>
+  </article>
+</section>
+
+<footer>
+  <p>이 브리핑은 공개된 기사와 논문 초록을 바탕으로 다시 쓴 요약입니다. 수치는 각 항목에 적은 출처의 것이며, 전망과 관측 보도는 표시해 두었습니다. 투자 판단을 위한 자료가 아닙니다.</p>
+  <p>지난 회차: <a href="https://claude.ai/artifact/U5CBjG9oZrebF1Dh8qHzrH">반도체 브리핑 모음</a></p>
+</footer>
+
+</main>
+</body>
+</html>
