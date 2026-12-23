@@ -1,6 +1,45 @@
 {
   "issues": [
     {
+      "date": "2026-12-23",
+      "kind": "일간",
+      "title": "반도체 데일리 브리핑 2026-12-23",
+      "url": "reports/daily-2026-12-23.html",
+      "summary": [
+        "트럼프 대통령이 12월 22일 수출통제 현대화법(S.6088) 서명 여부에 “두고 보자”고만 답했고, 중국 상무부는 대응 조치를 예고했으며, 산업통상부는 바세나르체제에서 첨단 메모리와 후공정 장비·부품 통제 추가가 논의되고 있다고 업계에 설명했습니다.",
+        "imec의 이방성 도체 배선 저항 분석(Applied Physics Letters), Cu·Ag·Au 원자층 증착 리뷰(Applied Physics Reviews), 하이브리드 본딩 수율을 패드 위치로 설명한 UCLA·imec 프리프린트, 스퍼터·MOCVD AlScN 막의 산소 침투 비교 프리프린트를 확인했습니다.",
+        "인텔이 중국에서 AI 칩 ‘크레센트 아일랜드’ 200만 개 이상의 구매 약정을 받았다는 보도(로이터)가 나왔고, 트렌드포스는 삼성전자의 HBM용 TSV 생산능력이 올해 말 월 18만 장에서 내년 말 28만 장으로 늘 것으로 전망했습니다."
+      ],
+      "items": [
+        "트럼프, 수출통제 현대화법 서명 여부에 “두고 보자” — 중국 상무부는 대응 조치 예고, 일본·네덜란드도 반발",
+        "산업부, 민·관 산업안보 대화 개최 — 바세나르체제에서 첨단 메모리·후공정 장비 통제 추가 논의 중",
+        "베이징대, 후면 전력망을 넣은 2nm급 연구용 PDK ‘PKP2’ 공개 보도 — SMIC의 BSPD 계획은 EDA 통제로 불투명",
+        "Effective line resistance of scaled interconnects with anisotropic conductors",
+        "Atomic layer deposition of coinage metals: Correlation between film structure and applications",
+        "Yield-Aware I/O Planning for Hybrid-Bonded Chiplets",
+        "Oxygen Penetration and Transport Kinetics in Al1-xScxN Thin Films",
+        "인텔, 중국에서 AI 칩 ‘크레센트 아일랜드’ 200만 개 이상 구매 약정 확보 보도",
+        "HBM용 TSV 생산능력: 삼성전자 월 18만→28만 장, SK하이닉스 20만→26만 장 — CXMT·YMTC도 증설",
+        "대만 공급망: ASIC 업체들 중국 고객에 선결제 요구, 장비 업체는 모듈 생산을 중국 밖으로"
+      ],
+      "tags": [
+        "수출통제",
+        "MATCH 법",
+        "증착 장비",
+        "바세나르체제",
+        "BSPDN",
+        "SMIC",
+        "배선 저항",
+        "ALD",
+        "하이브리드 본딩",
+        "스퍼터링",
+        "AlScN",
+        "HBM",
+        "TSV",
+        "인텔"
+      ]
+    },
+    {
       "date": "2026-12-22",
       "kind": "일간",
       "title": "반도체 데일리 브리핑 2026-12-22",

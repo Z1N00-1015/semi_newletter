@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>반도체 데일리 브리핑 2026-12-23</title>
+<meta name="claude:search" content="2026년 12월 23일자 반도체 업계 소식과 연구 동향을 정리한 일간 브리핑. 핵심 3줄, 배선·증착 관심 분야 소식, 논문·학회 연구 동향, 분야별 업계 소식을 한 단 칼럼의 카드로 읽고 항목마다 원문 링크로 이동한다. 뉴스 다이제스트, 데일리 리포트 형식.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 한 단 읽기용 칼럼(최대 46rem). 위계: 섹션 제목 > 항목 제목 > 본문 > 출처·보조 설명 */
+:root{--bg:#f5f6f4;--surface:#fff;--ink:#141c1f;--body-ink:#38454a;--muted:#6b787c;--line:#d7dcda;--accent:#a2501c;--accent-soft:#f3e4d8;
+--body:"IBM Plex Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;--mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#13191b;--surface:#1b2325;--ink:#f1f5f4;--body-ink:#c3cdce;--muted:#8b999b;--line:#313b3d;--accent:#e39a66;--accent-soft:#3a2a1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+main{max-width:46rem;margin:0 auto;padding:2.25rem 1.25rem 4rem;display:flex;flex-direction:column;gap:2rem}
+header{display:flex;flex-direction:column;gap:.35rem;border-bottom:2px solid var(--ink);padding-bottom:1.1rem}
+.eyebrow{font-family:var(--mono);font-size:.74rem;font-weight:500;letter-spacing:.08em;color:var(--muted)}
+h1{font-size:2rem;font-weight:700;line-height:1.25;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.sub{margin:0;font-size:.9rem;color:var(--muted)}
+.key{background:var(--accent-soft);border-radius:8px;padding:1.2rem 1.4rem}
+.key h2{margin:0 0 .6rem;font-size:1.05rem;font-weight:700;color:var(--accent)}
+.key ol{margin:0;padding-left:1.3rem;display:flex;flex-direction:column;gap:.5rem;color:var(--ink)}
+.key li::marker{font-family:var(--mono);font-weight:600;color:var(--accent)}
+section.block{display:flex;flex-direction:column;gap:1rem}
+section.block>h2{margin:0;font-size:1.4rem;font-weight:700;letter-spacing:-.01em;border-left:4px solid var(--accent);padding-left:.7rem;line-height:1.3}
+section.block>h3{margin:.4rem 0 0;font-family:var(--mono);font-size:.8rem;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+.note{margin:0;font-size:.9rem;color:var(--muted)}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.2rem 1.4rem 1.1rem;display:flex;flex-direction:column;gap:.65rem}
+.item h4{margin:0;font-size:1.13rem;font-weight:700;line-height:1.45;text-wrap:balance}
+.item p{margin:0;color:var(--body-ink)}
+.item ul{margin:0;padding-left:1.2rem;color:var(--body-ink);display:flex;flex-direction:column;gap:.3rem}
+.pub{font-family:var(--mono);font-size:.78rem;font-weight:500;color:var(--accent);letter-spacing:.01em}
+.flag{display:inline-block;font-size:.72rem;font-weight:700;padding:.02rem .45rem;border-radius:4px;border:1px solid var(--accent);color:var(--accent);margin-left:.35rem;vertical-align:.08em;white-space:nowrap}
+.why{border-top:1px solid var(--line);padding-top:.6rem}
+.why b{color:var(--accent)}
+.term{font-size:.9rem;color:var(--muted);border-left:2px solid var(--line);padding-left:.7rem}
+.src{font-size:.85rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-top:1rem;font-size:.8rem;color:var(--muted)}
+footer p{margin:0 0 .4rem}
+@media (max-width:420px){h1{font-size:1.6rem}.item{padding:1rem 1.05rem}}
+@media print{
+  :root{color-scheme:light;--bg:#fff;--surface:#fff;--ink:#141c1f;--body-ink:#38454a;--muted:#6b787c;--line:#d7dcda;--accent:#a2501c;--accent-soft:#f3e4d8}
+  @page{size:A4 portrait;margin:14mm 13mm}
+  body{font-size:10.5pt;line-height:1.6;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  main{max-width:none;padding:0;gap:1.3rem}
+  .item,.key,header,footer{break-inside:avoid}
+  section.block>h2,section.block>h3{break-after:avoid}
+  a{color:var(--accent)}
+}
+</style>
+</head>
+<body>
+<p style="max-width:46rem;margin:0 auto;padding:1rem 1.25rem 0;font-size:.9rem"><a href="../index.html">← 반도체 브리핑 모음</a></p>
+<main>
+
+<header>
+  <span class="eyebrow">DAILY BRIEFING · SEMICONDUCTOR</span>
+  <h1>반도체 데일리 브리핑 2026-12-23</h1>
+  <p class="sub">2026년 12월 23일(수) · 최근 24시간 업계 소식과 연구 10건 가운데 논문 4건 · 논문은 최근 7일 범위(1건은 범위 밖, 표시함)</p>
+</header>
+
+<section class="key" aria-label="오늘의 핵심 3줄">
+  <h2>오늘의 핵심 3줄</h2>
+  <ol>
+    <li>트럼프 대통령은 12월 22일 수출통제 현대화법(S.6088)에 서명할지 묻는 질문에 “두고 보자”고만 답했습니다. 중국 상무부는 대응 조치를 예고했고 일본·네덜란드도 반발했으며, 한국 산업통상부는 바세나르체제에서 첨단 메모리와 후공정 장비·부품을 통제 품목에 넣는 방안이 논의되고 있다고 업계에 설명했습니다.</li>
+    <li>연구 쪽에서는 imec이 이방성 도체 배선의 짧은 구간 저항 문제를 분석한 논문(Applied Physics Letters), Cu·Ag·Au 원자층 증착 리뷰(Applied Physics Reviews), 하이브리드 본딩 수율을 패드 위치로 설명한 UCLA·imec 프리프린트, 스퍼터와 MOCVD AlScN 막의 산소 침투를 비교한 프리프린트를 확인했습니다.</li>
+    <li>인텔이 중국에서 AI 칩 ‘크레센트 아일랜드’ 200만 개 이상의 구매 약정을 받았다는 보도(로이터)가 나왔고, 트렌드포스는 삼성전자의 HBM용 TSV 생산능력이 올해 말 월 18만 장에서 내년 말 28만 장으로 늘 것으로 전망했습니다.</li>
+  </ol>
+</section>
+
+<section class="block">
+  <h2>관심 분야</h2>
+
+  <article class="item">
+    <h4>트럼프, 수출통제 현대화법 서명 여부에 “두고 보자” — 중국 상무부는 대응 조치 예고, 일본·네덜란드도 반발</h4>
+    <p>상·하원을 만장일치로 통과한 수출통제 현대화법(S.6088)이 12월 22일(현지시간) 대통령에게 넘어갔습니다. 트럼프 대통령은 같은 날 서명할 것이냐는 질문에 “두고 보자, 지금 보고 있다”고 답했고, 법안을 “방금 받았다”고 말했습니다(ABC 뉴스). 월스트리트저널 인터뷰에서는 이 법이 반도체 기업 주가를 크게 떨어뜨릴 수 있고 미국이 칩을 만드는 나라인 만큼 좋지 않다는 취지로 우려를 나타냈습니다(이데일리가 인용). 백악관은 공식 입장을 내지 않았습니다.</p>
+    <p>대통령이 거부권을 행사하면 의회는 3분의 2 찬성으로 재의결할 수 있습니다. 대만 중앙통신은 대통령의 검토 기간 10일이 이번 의회가 끝나는 1월 3일을 넘기면, 서명 없이 법안이 폐기될 가능성도 있다고 전했습니다(트렌드포스가 인용).</p>
+    <p>어제 브리핑 이후 새로 확인한 내용은 다음과 같습니다.</p>
+    <ul>
+      <li><b>통제 대상을 고르는 기준:</b> 법안 속 MATCH 법은 중국이 스스로 충분히 만들지 못하는 장비를 주된 대상으로 삼습니다. 중국산 장비가 현재와 예상 수요의 75%를 채울 수 있는지를 따지고, 가격·시간당 처리량·신뢰성·정밀도도 함께 평가합니다. 목록은 제정 후 90일 안에 만들고 이후 5년간 해마다 다시 검토합니다(디일렉).</li>
+      <li><b>중국:</b> 상무부는 12월 22일 이 법안이 국제 경제·무역 질서를 해친다고 비판하고, 미국이 강행하면 단호하게 대응 조치를 하겠다고 밝혔습니다(워싱턴포스트, 신화통신 인용 보도).</li>
+      <li><b>일본:</b> 아카자와 료세이 경제산업상은 각국이 수출통제를 스스로 정할 권리가 훼손될 수 있다고 우려했습니다. 도쿄일렉트론은 동향을 지켜보며 법규를 지키겠다고 했고, 고쿠사이일렉트릭은 일본 정부가 규정을 고치기 전에는 영향을 가늠할 수 없다고 밝혔습니다.</li>
+      <li><b>네덜란드:</b> 롭 예턴 총리는 법안이 “불필요하고 현명하지 않다”고 말했습니다. ASML은 12월 22일 낸 입장문에서 법안을 검토하고 있으며 시행 과정이 여러 면에서 복잡하다고 했고, 이미 설치된 장비의 서비스를 제한하면 지식재산이 위험해지고 중국의 대체 장비 개발이 빨라질 수 있다고 경고했습니다(아주프레스).</li>
+      <li><b>증착 장비 업체의 중국 비중:</b> 지난 3월에 끝난 회계연도 기준으로 도쿄일렉트론은 매출의 34%, 고쿠사이일렉트릭은 35%가 중국에서 나왔습니다. 법안이 이름을 적지 않은 세정 장비가 주력인 스크린홀딩스도 약 40%입니다(칩 디스패치).</li>
+    </ul>
+    <p class="term">용어: 서명 없이 폐기되는 경우를 미국에서는 ‘포켓 비토’라고 부릅니다. 대통령이 법안을 받은 뒤 10일(일요일 제외) 안에 의회가 회기를 끝내 법안을 돌려보낼 수 없게 되면, 서명하지 않은 법안은 법률이 되지 못합니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 서명이 되면 증착·본딩 장비의 중국 판매와 유지보수가 법률로 묶이고, 서명이 미뤄져 회기를 넘기면 법안 자체가 사라질 수 있어, 앞으로 열흘 남짓이 증착 장비 업체의 중국 사업 범위를 가르는 기간이 됩니다. 통제 여부를 ‘중국이 수요의 75%를 자급하는가’로 정하는 기준은 중국 장비 업체의 증착 장비 국산화 속도가 곧 규제 범위를 좌우한다는 뜻이기도 합니다.</p>
+    <p class="src">출처: <a href="https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170">ABC News (12/22)</a> · <a href="https://edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=02696166645681472">이데일리 (12/23)</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=67199">디일렉 (12/22)</a> · <a href="https://www.washingtonpost.com/national-security/2026/12/22/china-europe-japan-hit-back-us-over-broad-chip-restrictions/">워싱턴포스트 (12/22)</a> · <a href="https://www.ajupress.com/view/20261223071226024">아주프레스 (12/23)</a> · <a href="https://chipdispatch.com/articles/us-export-control-bill-puts-japanese-chip-toolmakers-on-notice">Chip Dispatch (12/22)</a> · <a href="https://investor.asml.com/news/press-releases-and-announcements">ASML 입장문 (12/22)</a></p>
+  </article>
+
+  <article class="item">
+    <h4>산업부, 민·관 산업안보 대화 개최 — 바세나르체제에서 첨단 메모리·후공정 장비 통제 추가 논의 중</h4>
+    <p>산업통상부는 12월 22일 서울 무역안보관리원에서 제3회 ‘민·관 산업안보 대화’를 열고 국내 주요 반도체 기업, 관련 협회와 미국 법안의 영향을 점검했습니다. 산업부는 미국의 새 수출통제 정책과 함께, 한국을 포함해 42개국이 참여하는 바세나르체제에서 첨단 메모리와 반도체 후공정 장비·부품을 통제 품목에 추가하는 방안이 논의되고 있다고 설명했습니다. 품목으로 지정되면 국내 기업이 수출할 때 받아야 하는 허가 요건이 강화될 수 있습니다. 회의 뒤에는 첨단 메모리 업체, 장비·부품 업체와 따로 면담해 애로 사항을 들었습니다. 구체적인 후속 일정은 공개되지 않았습니다(시사저널).</p>
+    <p>같은 날 국내 증시에서는 이미 판 장비의 수리·업데이트까지 허가 대상이 된다는 점이 부각되면서 증착 장비 업체 주가가 장중 5~6% 내렸습니다(한국경제). 업체별 중국 매출 비중은 확인한 기사에 나오지 않았습니다.</p>
+    <p class="term">용어: 바세나르체제는 무기와 군사 용도로 쓰일 수 있는 민간 기술(이중용도 품목)의 수출을 참가국이 함께 관리하는 다자 협의체입니다. 여기서 정한 품목은 각국이 자기 나라 법령의 통제 목록에 옮겨 적습니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 미국 법안과 별개로 다자 체제에서도 후공정 장비·부품이 통제 품목으로 올라가면, 미국 대통령의 서명 여부와 관계없이 국내 본딩·패키징 장비 업체의 수출 허가 부담이 커질 수 있습니다.</p>
+    <p class="src">출처: <a href="https://www.sisajournal.com/news/articleView.html?idxno=398441">시사저널 (12/22)</a> · <a href="https://www.hankyung.com/article/202612225027i">한국경제 (12/22, 일부 유료)</a></p>
+  </article>
+
+  <article class="item">
+    <h4>베이징대, 후면 전력망을 넣은 2nm급 연구용 PDK ‘PKP2’ 공개 보도 — SMIC의 BSPD 계획은 EDA 통제로 불투명 <span class="flag">본문 일부 미확인</span></h4>
+    <p>디지타임스는 12월 22일 베이징대 집적회로학원이 후면전력공급을 포함한 연구용 공정 설계 키트(PDK) ‘PKP2’를 내놓았다고 보도했습니다. 게이트올어라운드(GAA) 트랜지스터를 바탕으로 소자, 표준 셀, 후면 전력망(BSPDN)을 함께 다루며 2nm급 공정을 기준으로 삼았다는 내용입니다. 기사 본문은 열지 못해 도입부만 확인했습니다.</p>
+    <p>베이징대의 PKP 공식 페이지에서 확인한 내용은 이렇습니다. PKP2는 2026년 8월에 1.0판이 나왔고, 트랜지스터 뒷면에 직접 닿는 후면 콘택(BSC)과 후면 배선층을 설계 규칙, 설계 규칙 검사(DRC)·회로 일치 검사(LVS) 파일, 기생 저항·용량 추출 자료에 반영했습니다. 4.5트랙 표준 셀 라이브러리(셀 종류 32개, 변형 56개)와 후면 콘택을 쓴 SRAM 레이아웃도 들어 있습니다. 학술·연구용이며, 이 설계는 실제 파운드리에서 만들 수 없다고 페이지에 적혀 있습니다. 금속층 수와 배선 피치는 페이지에 나오지 않습니다.</p>
+    <p>디지타임스는 같은 날 다른 기사에서, 미국이 12월 15일부터 BSPD 관련 설계 자동화(EDA) 소프트웨어와 공정 기술을 통제하면서 후면 전력 공정 플랫폼 투자를 검토하는 것으로 알려진 SMIC의 계획이 영향을 받을 수 있다고 전했습니다. 이 기사도 도입부만 확인했습니다.</p>
+    <p class="term">용어: PDK는 공정에서 만들 수 있는 소자의 전기 모델, 층별 치수 규칙, 검증 파일을 묶은 설계 자료입니다. 회로 설계자는 이것이 있어야 그 공정으로 칩을 설계하고 배선 저항·용량을 계산할 수 있습니다. 연구용 PDK는 실제 공정이 아니라 공개 문헌을 바탕으로 추정한 값을 씁니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 미국이 통제한 것은 후면 전력용 설계 소프트웨어와 공정 기술인데, 중국 학계가 후면 콘택과 후면 배선의 설계 규칙·기생 추출 자료를 직접 만들어 공개하고 있어 설계 쪽 학습은 통제 밖에서 진행되고 있습니다. 다만 실제 공정 데이터가 없는 예측용 자료여서 양산 공정 개발을 대신하지는 못합니다.</p>
+    <p class="src">출처: <a href="https://www.digitimes.com/news/a20261221PD236/bspdn-design-gaa-wafer.html">DIGITIMES — PKP2 (12/22, 유료)</a> · <a href="https://pkp.pkueda.org.cn/">베이징대 PKP 공식 페이지</a> · <a href="https://www.digitimes.com/news/a20261221PD235/smic-eda-2026-design-technology.html">DIGITIMES — SMIC (12/22, 유료)</a></p>
+  </article>
+</section>
+
+<section class="block">
+  <h2>연구 동향 — 논문·학회</h2>
+  <p class="note">arXiv 접속이 제한되어 초록 페이지를 직접 열지 못한 날입니다. 아래 프리프린트 2편은 검색 결과에 표시된 초록과 전문 매체의 논문 소개 페이지로 확인한 범위만 적었습니다. 제목만 본 1편(ALD로 TiN 위에 HZO를 올릴 때 첫 전구체가 계면을 좌우한다는 arXiv:2612.33576)은 내용을 확인하지 못해 싣지 않았습니다. 새 학회 발표는 찾지 못했습니다.</p>
+
+  <article class="item">
+    <h4>Effective line resistance of scaled interconnects with anisotropic conductors <span class="flag">12/8 게재 · 7일 범위 밖</span></h4>
+    <p class="pub">Applied Physics Letters 129, 231903 · 2026-12-08 게재 · imec, KU 루뱅 (H.-Y. Lee, C. Adelmann 외)</p>
+    <p>전류가 흐르는 방향에 따라 비저항이 크게 다른 이방성 도체를 배선에 썼을 때 실제 배선 저항이 어떻게 되는지를 계산한 연구입니다. 유한요소 시뮬레이션에, 실제에 가까운 CPU 레이아웃에서 뽑은 배선 길이 분포를 결합했습니다. 이방성 도체는 배선 길이 방향의 비저항은 낮지만 막 두께 방향의 비저항이 높아서, 비아에서 들어온 전류가 배선 단면 전체로 퍼지지 못합니다. 그 결과 콘택 근처에서 저항이 크게 늘고, 이 손실은 길이가 짧은 배선일수록 비중이 커집니다. 배선 옆면으로 전류를 넣는 측면 콘택을 쓰면 손실이 일부 줄지만, 저자들은 짧은 구간의 저항이 이방성 도체를 첨단 배선에 쓰는 데 여전히 핵심 걸림돌이라고 결론지었습니다. 초록에는 수치가 없습니다. 게재일이 7일 범위를 벗어나지만 지난 회차에 싣지 않은 논문이어서 포함했습니다.</p>
+    <p class="term">용어: 이방성 도체는 결정 구조가 층상이어서 층 안쪽 방향으로는 전기가 잘 흐르고 층을 가로지르는 방향으로는 잘 흐르지 않는 금속성 물질입니다.</p>
+    <p class="why"><b>왜 중요한가</b> — Cu 이후 후보로 거론되는 층상 금속은 막 비저항만 보면 유리하지만, 실제 칩의 하부 배선은 대부분 짧고 위아래 비아로 연결되므로 재료 평가에 비아–배선 접속 저항과 배선 길이 분포를 함께 넣어야 한다는 점을 보여 줍니다.</p>
+    <p class="src">원문: <a href="https://doi.org/10.1063/5.0355110">DOI 10.1063/5.0355110</a></p>
+  </article>
+
+  <article class="item">
+    <h4>Atomic layer deposition of coinage metals: Correlation between film structure and applications <span class="flag">리뷰 논문</span></h4>
+    <p class="pub">Applied Physics Reviews 13, 041345 · 2026-12-18 게재 · 룩셈부르크 과학기술연구소(LIST), 그르노블 알프대 LMGP 외 · 오픈 액세스</p>
+    <p>Cu, Ag, Au(그리고 Ni)의 원자층 증착(ALD)을 열 ALD와 플라즈마 ALD로 나눠 정리한 리뷰입니다. 핵심 문제는 금속의 표면 에너지가 산화물 기판보다 높아서 막이 고르게 덮이지 않고 섬 모양으로 자란다는 점입니다. 섬들이 서로 이어지는 임계 두께에 이르러야 비저항이 급격히 내려가므로, 얇으면서 연속인 막을 얻기가 어렵습니다. 저자들은 증착 온도를 낮춰 표면 원자의 이동을 줄이는 것을 해법으로 꼽았습니다. 확인한 범위의 Cu 표를 보면, 플라즈마 ALD는 기판 온도 40~50°C 공정까지 보고돼 있고 막 두께 10~50 nm에서 비저항이 4~29 μΩ·cm입니다. 열 ALD는 1.7 μΩ·cm대부터 수십 μΩ·cm까지 보고 값의 폭이 넓습니다. 같은 전구체라도 Ru 위에서는 나노입자 형태로, Pd·Pt 위에서는 매끈한 연속막으로 자란 사례가 실려 있습니다. 초록에 따르면 영역 선택 증착과 공간 분할 ALD도 다루지만, 분량이 길어 그 부분은 읽지 못했습니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 스퍼터로 덮기 어려운 좁고 깊은 구조에 Cu 시드나 라이너를 ALD로 올리려 할 때 부딪히는 연속막 형성 문제와, 하부막 종류에 따라 핵생성이 달라지는 양상을 전구체·온도별로 한데 모은 자료입니다.</p>
+    <p class="src">원문: <a href="https://doi.org/10.1063/5.0315383">DOI 10.1063/5.0315383</a></p>
+  </article>
+
+  <article class="item">
+    <h4>Yield-Aware I/O Planning for Hybrid-Bonded Chiplets <span class="flag">프리프린트 · 동료평가 전</span></h4>
+    <p class="pub">arXiv:2612.27558 · 2026-12-16 제출 · UCLA, imec (A. P. Graening, P. Gupta 외)</p>
+    <p>칩 여러 개를 하이브리드 본딩으로 쌓을 때의 접합 수율을 설계 단계에서 높이는 방법을 제안했습니다. 기존 접합 수율 모델에 정전기 방전(ESD) 위험, 다이 가장자리 결함, 기계적 응력을 추가했고, 그 결과 접합 불량이 패드가 다이의 어느 위치에 있느냐에 따라 달라진다는 점을 보였습니다. 이를 바탕으로 위험이 큰 영역을 찾아 신호 핀 배정을 조정하는 최적화 틀을 만들었습니다. 예시 시스템에서 패드를 무작위로 배정했을 때보다 수율이 최대 19.9%포인트 올랐습니다. 이 요약은 세미컨덕터 엔지니어링의 논문 소개 페이지에 실린 초록 발췌를 따랐습니다.</p>
+    <p class="term">용어: I/O 패드는 칩과 칩 사이에 신호와 전력이 드나드는 접점입니다. ESD는 접합이나 취급 중에 쌓인 정전기가 한꺼번에 흘러 얇은 절연막이나 소자를 망가뜨리는 현상입니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 하이브리드 본딩 수율을 공정(평탄도, 파티클, 정렬) 쪽에서만 올리는 것이 아니라, 불량이 잘 나는 가장자리·응력 집중 위치를 피해 패드를 배치하는 설계 규칙으로도 보완할 수 있다는 근거가 됩니다.</p>
+    <p class="src">원문: <a href="https://arxiv.org/abs/2612.27558">arXiv:2612.27558</a> · 소개: <a href="https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/">Semiconductor Engineering (12/18)</a></p>
+  </article>
+
+  <article class="item">
+    <h4>Oxygen Penetration and Transport Kinetics in Al<sub>1-x</sub>Sc<sub>x</sub>N Thin Films <span class="flag">프리프린트 · 동료평가 전</span></h4>
+    <p class="pub">arXiv:2612.31682 · 2026-12-18 제출 · Zhang, Esteves, Moe, Ford, Olsson III, Stach</p>
+    <p>유기금속 화학기상증착(MOCVD)과 동시 스퍼터링으로 만든 AlScN 막이 공기 중에서 얼마나 깊이 산화되는지를 이차이온 질량분석(SIMS)으로 비교했습니다. 상온에서 공기에 둔 경우와 373~773 K에서 열처리한 경우를 측정했습니다. MOCVD 막은 몇 달이 지나도 산소 침투 깊이가 거의 변하지 않았고, 열처리 뒤의 변화도 표면 근처에 머물렀습니다. 스퍼터 막은 표면 아래로 산소가 더 뚜렷하게 퍼졌습니다. 결정립계를 따라가는 확산을 다루는 해리슨 모델로 분석한 확산 계수는 약 10⁻¹⁷~10⁻¹⁵ cm²/s, 활성화 에너지는 0.04~0.11 eV였고, Sc 함량이 높은 막일수록 확산이 빨랐습니다. 초록 페이지는 직접 열지 못했고, 검색 결과에 표시된 초록 문장으로 확인했습니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 같은 조성이라도 스퍼터 막은 결정립계가 산소의 빠른 통로가 된다는 것을 깊이 방향 분석으로 정량화한 결과로, 스퍼터 질화물·금속 막을 증착한 뒤 대기에 노출되는 시간과 캡핑 여부를 관리해야 하는 근거가 됩니다.</p>
+    <p class="src">원문: <a href="https://arxiv.org/abs/2612.31682">arXiv:2612.31682</a></p>
+  </article>
+</section>
+
+<section class="block">
+  <h2>분야별 업계 소식</h2>
+
+  <h3>기업 동향</h3>
+  <article class="item">
+    <h4>인텔, 중국에서 AI 칩 ‘크레센트 아일랜드’ 200만 개 이상 구매 약정 확보 보도 <span class="flag">관계자 인용 보도</span></h4>
+    <p>로이터는 12월 22일 관계자 3명을 인용해, 바이트댄스·알리바바·텐센트 등 중국 기업이 인텔의 AI 칩 크레센트 아일랜드를 200만 개 넘게 사기로 약정했다고 보도했습니다. 금액으로는 160억~220억 달러로 추정됩니다. 다만 한 관계자는 확정 주문이 아직 없다고 했고 다른 두 관계자는 주요 클라우드 업체가 이미 주문했다고 말해, 구속력이 어느 정도인지는 엇갈립니다. 인텔은 칩 하나에 8,000~1만 1,000달러를 제시한 것으로 전해졌습니다. 인텔은 연 50만 개 이상을 공급할 수 있고 100만 개를 목표로 한다고 밝혔으며, 양산은 2027년 2분기에 시작될 전망입니다. 배경에는 엔비디아가 수출 규정에 맞춘 중국용 칩 여러 종의 출하를 멈춘 일이 있습니다. 제조 공정과 패키징 방식은 확인한 기사에 나오지 않습니다(트렌드포스가 로이터를 인용해 정리).</p>
+    <p class="term">용어: AI 칩(가속기)은 인공지능 모델의 학습이나 추론 계산을 빠르게 처리하도록 만든 프로세서로, 고대역폭 메모리(HBM)나 대용량 메모리와 함께 한 패키지에 넣어 씁니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 약정이 실제 주문으로 이어지면 인텔의 생산·패키징 물량이 크게 늘지만, 의회를 통과한 수출통제 법안이 엔비디아와 똑같이 인텔의 중국 판매에도 적용될 수 있어 성사 여부가 법안 처리에 달려 있습니다.</p>
+    <p class="src">출처: <a href="https://www.trendforce.com/news/2026/12/22/news-intel-reportedly-secures-up-to-us22b-in-china-ai-chip-commitments-amid-nvidia-shipment-disruptions">TrendForce (12/22)</a> · <a href="https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561">로이터 (Investing.com 게재, 12/22)</a></p>
+  </article>
+
+  <h3>메모리</h3>
+  <article class="item">
+    <h4>HBM용 TSV 생산능력: 삼성전자 월 18만→28만 장, SK하이닉스 20만→26만 장 — CXMT·YMTC도 증설 <span class="flag">전망</span></h4>
+    <p>트렌드포스 전망에 따르면 HBM을 만드는 데 필요한 실리콘 관통 전극(TSV) 공정의 처리 능력은 삼성전자가 올해 말 월 18만 장에서 내년 말 28만 장으로 약 56%, SK하이닉스가 20만 장에서 26만 장으로 30% 늘어납니다. 메모리 3사의 D램 웨이퍼 투입량 가운데 HBM이 차지하는 비중은 올해 말 22%에서 내년 말 30%로 높아질 전망입니다. 중국 업체도 범용 제품을 키우고 있습니다. 카운터포인트는 CXMT의 D램 생산능력이 월 약 32만 장에서 내년 약 42만 장으로 늘고 올해 D램 매출 점유율이 9%에 이를 것으로 추산했습니다. YMTC는 3분기 낸드 출하량 점유율 16%로 삼성전자(24%), SK하이닉스(21%)에 이어 3위였고, 옴디아는 YMTC의 분기 웨이퍼 투입량이 올해 1분기 34만 5천 장에서 내년 4분기 66만 6천 장으로 늘 것으로 봤습니다(파이낸셜뉴스).</p>
+    <p class="why"><b>왜 중요한가</b> — TSV는 구멍을 식각한 뒤 절연막·배리어·시드를 증착하고 구리를 채우는 공정이어서, TSV 처리 능력 증설 폭이 곧 관련 증착·도금·CMP 장비 수요의 크기를 보여 줍니다. 미국 법안이 TSV 증착·식각 장비를 통제 품목으로 적은 것도 같은 이유입니다.</p>
+    <p class="src">출처: <a href="https://www.fnnews.com/news/202612230710462995">파이낸셜뉴스 (12/23)</a></p>
+  </article>
+
+  <h3>시장·정책</h3>
+  <article class="item">
+    <h4>대만 공급망: ASIC 업체들 중국 고객에 선결제 요구, 장비 업체는 모듈 생산을 중국 밖으로</h4>
+    <p>대만 공상시보에 따르면 주문형 반도체(ASIC) 설계 업체 알칩과 GUC는 일부 중국 고객 과제에서 웨이퍼를 투입하기 전에 대금 전액을 받는 조건을 걸고 있습니다. 다른 ASIC 업체 PGC는 16nm 이하 공정 제품의 출하가 수출 심사로 늦어지면서 11월 매출이 전달보다 39.2% 줄어 9개월 만에 가장 낮았습니다(대만 중앙통신). 장비 쪽에서는 대만 업체가 중국에 장비·부품을 팔거나 사후 서비스를 하는 데 제약이 생길 수 있고, 주요 장비 업체들이 모듈 생산을 중국에서 대만과 동남아로 옮기고 있다는 보도가 나왔습니다(경제일보). 공상시보는 AI 수요가 강해 중국 주문이 빠진 자리를 TSMC와 패키징·테스트 업체가 채울 수 있다고 봤습니다. 모두 트렌드포스가 대만 매체를 인용해 정리한 내용입니다.</p>
+    <p class="why"><b>왜 중요한가</b> — 법안이 아직 서명되지 않았는데도 공급망은 결제 조건과 생산지를 먼저 바꾸고 있어, 장비 부품·모듈 조달 경로가 중국 밖으로 옮겨 가는 흐름이 법안 처리와 무관하게 이어질 가능성을 보여 줍니다.</p>
+    <p class="src">출처: <a href="https://www.trendforce.com/news/2026/12/22/news-u-s-house-passes-chip-export-bill-taiwans-asic-ai-server-and-foundry-orders-face-potential-shifts">TrendForce (12/22)</a></p>
+  </article>
+</section>
+
+<footer>
+  <p>이 브리핑은 공개된 기사와 논문 초록을 바탕으로 다시 쓴 요약입니다. 수치는 각 항목에 적은 출처의 것이며, 전망과 관계자 인용 보도, 직접 확인하지 못한 부분은 표시해 두었습니다. 투자 판단을 위한 자료가 아닙니다.</p>
+  <p>지난 회차: <a href="https://claude.ai/artifact/U5CBjG9oZrebF1Dh8qHzrH">반도체 브리핑 모음</a></p>
+</footer>
+
+</main>
+</body>
+</html>
