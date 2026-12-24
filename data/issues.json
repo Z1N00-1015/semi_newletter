@@ -1,6 +1,44 @@
 {
   "issues": [
     {
+      "date": "2026-12-24",
+      "kind": "일간",
+      "title": "반도체 데일리 브리핑 2026-12-24",
+      "url": "reports/daily-2026-12-24.html",
+      "summary": [
+        "트럼프 대통령이 수출통제 현대화법(S.6088)이 “대규모 무역전쟁”을 부를 수 있다며 거부권을 시사했고, 로이터는 중국이 희토류 수출 전면 금지와 중국산 희토류가 들어간 외국산 반도체 장비 통제까지 검토 중이라고 보도했습니다.",
+        "IEDM 2026의 BEOL 호환 다이아몬드 열 비아(스탠퍼드)와 HZO 커패시터 DC·AC TDDB(CEA-Leti) 발표, 초박막 MoSi의 두께–저항 스케일링 프리프린트를 새로 확인했으며, 배선 금속을 직접 다룬 새 논문은 찾지 못했습니다.",
+        "중국 장비 업체들이 인수로 PVD·하이브리드 본딩·CMP 영역을 넓히고 있고(트렌드포스), 삼성전자는 HBM4E용 D램 라인에 20조 원 이상을 투자할 계획으로 보도됐습니다(회사 확인은 없음)."
+      ],
+      "items": [
+        "트럼프, 수출통제 현대화법 거부권 시사 — 중국은 희토류 수출 전면 금지와 ‘중국산 희토류가 든 외국산 반도체 장비’ 통제까지 검토",
+        "중국 장비 업체 인수 확대 — 파이오텍은 PVD, NAURA는 하이브리드 본딩, AMEC는 CMP로 영역 확장",
+        "국내 증착 장비 업체의 중국 매출 비중 — 주성엔지니어링 27.9%, 원익IPS 18.7%, 테스 12.4%",
+        "BEOL-Compatible 2-Tier Diamond 3D Thermal Scaffolding for Non-Aligned Cooling of Dense 3D ICs (논문 16-3)",
+        "Insights into the Reliability of HZO Ferroelectric Capacitors Through Comprehensive DC/AC TDDB and Leakage Studies (논문 18-4)",
+        "Exponential Thickness Scaling of Electrical Transport Under Extreme Confinement: Implications for Ultrathin MoSi Devices",
+        "중국 메모리 업체의 DUV 재고와 증설 — CXMT 액침 노광기 약 42대 추정, ASML은 2027년 DUV 액침 생산능력 30% 확대 계획",
+        "삼성전자, HBM4E용 D램 라인에 20조 원 이상 투자 보도 — 트렌드포스 “HBM의 D램 웨이퍼 비중 22%→30%”",
+        "삼성전자 엑시노스 2700 — 2세대 2nm(SF2P) 공정과 SbS 패키징으로 열저항 최대 20% 감소"
+      ],
+      "tags": [
+        "수출통제",
+        "MATCH 법",
+        "증착 장비",
+        "희토류",
+        "스퍼터링",
+        "하이브리드 본딩",
+        "열 관리",
+        "TDDB",
+        "강유전체 HZO",
+        "배선 저항",
+        "HBM",
+        "DUV",
+        "삼성전자",
+        "IEDM"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "kind": "일간",
       "title": "반도체 데일리 브리핑 2026-12-23",
