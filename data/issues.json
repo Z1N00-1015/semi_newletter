@@ -49,6 +49,43 @@
       ]
     },
     {
+      "date": "2026-12-26",
+      "kind": "일간",
+      "title": "반도체 데일리 브리핑 2026-12-26",
+      "url": "reports/daily-2026-12-26.html",
+      "summary": [
+        "트럼프 대통령이 수출통제 현대화법(S.6088)에 서명하겠다고 밝힌 뒤 중국 상무부가 12월 25일 대응 조치를 예고했고, 로이터는 중국 매출이 20~36%인 주요 장비 업체들이 서비스 허가 규제에 크게 노출됐다고 분석했습니다.",
+        "텅스텐 증착 가스 WF6는 새 공급사 인증에 12~18개월이 걸린다는 ITIF 보고서가 나왔고, 삼성전자는 에스앤에스텍의 EUV 블랭크마스크를 내년 2월 다시 평가합니다(디일렉).",
+        "TiN·CrN 공공의 산소·수소 거동, 레이저 증착의 조성 제어, 다이아몬드 막의 접촉 저항을 다룬 프리프린트 3편을 새로 확인했으며, 배선 금속을 직접 다룬 새 논문은 찾지 못했습니다."
+      ],
+      "items": [
+        "수출통제법 서명 임박, 주요 장비 업체의 중국 매출은 20~36% — 장비 판매보다 서비스 허가가 변수",
+        "미국 싱크탱크 ITIF “중국, 텅스텐에서 WF6 가스로 지렛대 확대” — 새 공급사 인증에 12~18개월",
+        "삼성전자, 에스앤에스텍 EUV 블랭크마스크 내년 2월 재평가 — 4월 평가의 걸림돌은 증착 파티클",
+        "Oxygen and hydrogen interactions at native vacancy complexes in TiN and CrN: a first-principles study",
+        "Laser Spot Geometry Engineering for In-Situ Stoichiometry Tuning in Pulsed Laser Deposition",
+        "Nucleation-Layer-Free Polycrystalline Diamond Membranes for High-Quality Heterointegration",
+        "메모리 3사의 중국 지도 — SK하이닉스 D램 생산의 30~35%, 삼성전자 낸드의 약 40%가 중국",
+        "TSMC 가동률 97% 추정, 2027년 첨단 공정 가격 5~10% 인상설 — 3분기 순수 파운드리 점유율 약 75%",
+        "KEC·경상북도·구미시, 최대 5,000억 원 규모 8인치 파운드리 추진"
+      ],
+      "tags": [
+        "수출통제",
+        "MATCH 법",
+        "증착 장비",
+        "WF6",
+        "EUV 블랭크마스크",
+        "TiN",
+        "PLD",
+        "다이아몬드",
+        "콘택 저항",
+        "D램",
+        "3D 낸드",
+        "TSMC",
+        "전력반도체"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "kind": "일간",
       "title": "반도체 데일리 브리핑 2026-12-24",
