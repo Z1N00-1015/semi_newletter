@@ -1,6 +1,43 @@
 {
   "issues": [
     {
+      "date": "2026-12-29",
+      "kind": "일간",
+      "title": "반도체 데일리 브리핑 2026-12-29",
+      "url": "reports/daily-2026-12-29.html",
+      "summary": [
+        "곧 법률이 되는 수출통제 현대화법(S.6088)의 최종 문안은 TSV 증착·식각 장비와 하이브리드 본더를 통제 목록에 넣고, 90일 안에 대상 장비 확정, 150일 안에 통제 규정 제정을 요구합니다.",
+        "램리서치가 Cu–Cu 접합 계면의 결정립 섞임을 세 가지 수치로 재는 방법을 내놓았고, 210°C 접합에서 이어진 계면 비율은 굵은 결정립끼리 6.1%, 굵은 쪽과 미세한 쪽을 짝지으면 최대 54.5%였습니다.",
+        "미국 국방부가 중국 최대 D램 업체 CXMT를 중국 군사기업 명단에서 뺐지만, 법원 판결에 따른 절차상 조치이며 장비 수출통제는 그대로입니다."
+      ],
+      "items": [
+        "수출통제 현대화법 최종 문안으로 본 증착 장비 규제 일정 — 90일 안에 대상 확정, 150일 안에 규정 제정",
+        "TSMC, 패널 패키징 CoPoS용 핵심 장비 선정 단계 — 장비 투자는 2027년, 양산은 2028년 전후 관측",
+        "국내 하이브리드 본더 현황 — 한미반도체는 연말 2세대 시제품 공개 예정, 한화세미텍은 SK하이닉스에서 평가 중",
+        "Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications",
+        "ALDTwin: A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing",
+        "A Three-Dimensional Level-Set Framework for Stress-Coupled Thermal Oxidation of Silicon",
+        "미 국방부, CXMT를 중국 군사기업 명단에서 제외 — 법원 판결에 따른 절차상 조치, 재지정 가능성은 남아",
+        "삼성전자·SK하이닉스 중국 공장의 미국산 장비 반입 허가, 12월 31일 만료 — 2027년분 승인은 아직 확인 안 돼",
+        "태성, JWMT 시흥 유리기판 양산 라인에 관통홀 식각 장비 공급 — 두께 2.0mm까지 대응"
+      ],
+      "tags": [
+        "수출통제",
+        "MATCH 법",
+        "증착 장비",
+        "하이브리드 본딩",
+        "Cu-Cu 접합",
+        "ALD",
+        "TSV",
+        "패널 레벨 패키징",
+        "유리기판",
+        "첨단 패키징",
+        "D램",
+        "CXMT",
+        "TSMC"
+      ]
+    },
+    {
       "date": "2026-12-28",
       "kind": "일간",
       "title": "반도체 데일리 브리핑 2026-12-28",
